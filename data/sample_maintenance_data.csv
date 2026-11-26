@@ -1,0 +1,1501 @@
+product_age_days,usage_hours_per_day,total_usage_hours,previous_service_count,days_since_last_service,product_category,maintenance_risk
+227,8.7,1974.8999999999999,0,227,HVAC & Industrial Cooling,Low
+1699,15.4,26164.600000000002,6,331,Power Generators & Alternators,High
+608,21.9,13315.199999999999,1,465,Packaging & Processing Machinery,High
+420,15.2,6384.0,3,31,HVAC & Industrial Cooling,Low
+1232,13.2,16262.4,11,95,Air Compressors & Pneumatics,Medium
+583,16.6,9677.800000000001,4,35,General Industrial Equipment,Low
+1501,11.3,16961.3,12,227,Packaging & Processing Machinery,High
+1553,3.2,4969.6,6,402,Packaging & Processing Machinery,Medium
+1068,13.2,14097.599999999999,6,104,HVAC & Industrial Cooling,Low
+1676,21.2,35531.2,8,253,Electric Motors & Drives,High
+1722,5.5,9471.0,12,200,Air Compressors & Pneumatics,Medium
+1342,15.8,21203.600000000002,8,116,HVAC & Industrial Cooling,Medium
+507,6.0,3042.0,7,15,Air Compressors & Pneumatics,Low
+1284,12.7,16306.8,5,257,Air Compressors & Pneumatics,High
+952,3.9,3712.7999999999997,0,952,General Industrial Equipment,Medium
+449,11.0,4939.0,3,23,Packaging & Processing Machinery,Low
+186,17.1,3180.6000000000004,0,186,Power Generators & Alternators,Medium
+579,9.0,5211.0,0,579,General Industrial Equipment,High
+1494,15.3,22858.2,6,170,General Industrial Equipment,High
+1150,17.9,20585.0,4,80,Air Compressors & Pneumatics,High
+1050,20.5,21525.0,9,161,Material Handling Equipment,High
+1026,6.7,6874.2,7,210,Packaging & Processing Machinery,Low
+1464,10.0,14640.0,7,84,Electric Motors & Drives,Low
+980,5.0,4900.0,3,385,General Industrial Equipment,Medium
+318,21.8,6932.400000000001,2,121,Power Generators & Alternators,Low
+1307,20.5,26793.5,4,60,Material Handling Equipment,Medium
+225,12.8,2880.0,3,11,Material Handling Equipment,Low
+627,18.8,11787.6,3,152,Electric Motors & Drives,High
+1575,12.4,19530.0,8,45,General Industrial Equipment,Medium
+546,14.5,7917.0,4,127,Power Generators & Alternators,Low
+1688,3.8,6414.4,10,176,Packaging & Processing Machinery,Medium
+894,17.1,15287.400000000001,4,245,Industrial Pumps & Fluid Systems,High
+1171,4.6,5386.599999999999,2,269,Power Generators & Alternators,Medium
+835,18.5,15447.5,2,201,Electric Motors & Drives,High
+1212,17.6,21331.2,10,211,Material Handling Equipment,High
+844,16.2,13672.8,5,271,Packaging & Processing Machinery,High
+257,2.7,693.9000000000001,4,66,Power Generators & Alternators,Low
+245,8.1,1984.5,3,39,Industrial Pumps & Fluid Systems,Low
+977,7.3,7132.099999999999,5,255,Industrial Pumps & Fluid Systems,Medium
+1749,9.2,16090.8,11,119,Air Compressors & Pneumatics,Medium
+44,3.8,167.2,0,44,Air Compressors & Pneumatics,Low
+1210,20.7,25047.0,7,108,HVAC & Industrial Cooling,Medium
+1701,13.1,22283.1,11,250,Electric Motors & Drives,High
+1314,8.1,10643.4,5,211,General Industrial Equipment,Medium
+1210,9.9,11979.0,11,131,Power Generators & Alternators,Low
+76,10.9,828.4,0,76,Power Generators & Alternators,Low
+353,14.0,4942.0,6,76,General Industrial Equipment,Low
+873,12.3,10737.900000000001,2,227,HVAC & Industrial Cooling,Medium
+1738,20.4,35455.2,7,24,Material Handling Equipment,Medium
+159,11.9,1892.1000000000001,2,26,Material Handling Equipment,Low
+1464,21.8,31915.2,12,27,HVAC & Industrial Cooling,Medium
+124,19.0,2356.0,0,124,Material Handling Equipment,Medium
+656,6.2,4067.2000000000003,5,124,Air Compressors & Pneumatics,Low
+784,20.6,16150.400000000001,6,156,Power Generators & Alternators,High
+1345,4.3,5783.5,10,85,HVAC & Industrial Cooling,Low
+823,18.3,15060.900000000001,4,161,Power Generators & Alternators,High
+1336,9.6,12825.6,6,356,General Industrial Equipment,High
+98,19.6,1920.8000000000002,2,57,Industrial Pumps & Fluid Systems,Low
+1713,19.4,33232.2,11,24,Air Compressors & Pneumatics,Medium
+40,18.1,724.0,0,40,Packaging & Processing Machinery,Low
+1307,17.8,23264.600000000002,9,184,Air Compressors & Pneumatics,High
+901,8.1,7298.099999999999,4,93,HVAC & Industrial Cooling,Low
+579,3.6,2084.4,5,50,Packaging & Processing Machinery,Low
+1187,10.1,11988.699999999999,6,333,Industrial Pumps & Fluid Systems,High
+741,5.5,4075.5,2,270,HVAC & Industrial Cooling,Medium
+52,15.9,826.8000000000001,0,52,Electric Motors & Drives,Low
+844,8.9,7511.6,3,318,Power Generators & Alternators,Medium
+375,21.5,8062.5,2,131,Industrial Pumps & Fluid Systems,Medium
+331,14.8,4898.8,2,145,Power Generators & Alternators,Low
+392,18.4,7212.799999999999,2,31,Material Handling Equipment,Low
+425,4.7,1997.5,1,115,Electric Motors & Drives,Low
+247,19.2,4742.4,1,16,Electric Motors & Drives,Low
+170,20.5,3485.0,1,159,Industrial Pumps & Fluid Systems,Medium
+1669,11.7,19527.3,7,311,Electric Motors & Drives,High
+987,14.1,13916.699999999999,6,39,Packaging & Processing Machinery,Low
+1263,17.3,21849.9,6,135,Electric Motors & Drives,High
+1014,5.5,5577.0,5,88,Power Generators & Alternators,Low
+1022,12.1,12366.199999999999,9,142,Power Generators & Alternators,Medium
+1676,10.0,16760.0,11,76,HVAC & Industrial Cooling,Medium
+1669,4.9,8178.1,10,32,Power Generators & Alternators,Low
+857,9.4,8055.8,3,198,HVAC & Industrial Cooling,Medium
+712,3.4,2420.7999999999997,6,83,Power Generators & Alternators,Low
+1513,2.5,3782.5,9,14,Packaging & Processing Machinery,Low
+1033,4.7,4855.1,4,91,General Industrial Equipment,Low
+385,21.3,8200.5,4,34,HVAC & Industrial Cooling,Medium
+1037,13.0,13481.0,5,273,Air Compressors & Pneumatics,High
+1377,21.3,29330.100000000002,7,11,Material Handling Equipment,Medium
+1186,10.6,12571.6,8,31,Industrial Pumps & Fluid Systems,Low
+917,8.2,7519.4,6,81,Power Generators & Alternators,Low
+156,12.1,1887.6,0,156,Electric Motors & Drives,Medium
+1159,10.8,12517.2,4,352,General Industrial Equipment,Medium
+1038,4.1,4255.799999999999,2,233,Power Generators & Alternators,Low
+633,14.8,9368.4,2,81,Electric Motors & Drives,Medium
+1431,6.3,9015.3,7,77,Material Handling Equipment,Medium
+1043,14.4,15019.2,6,103,Material Handling Equipment,High
+80,15.0,1200.0,0,80,Material Handling Equipment,Medium
+1082,5.0,5410.0,5,28,Electric Motors & Drives,Low
+1515,3.2,4848.0,14,137,Power Generators & Alternators,Low
+1349,17.6,23742.4,8,91,Material Handling Equipment,High
+1350,11.2,15119.999999999998,7,263,Packaging & Processing Machinery,High
+1779,3.2,5692.8,14,190,HVAC & Industrial Cooling,Medium
+808,21.9,17695.199999999997,1,742,Electric Motors & Drives,High
+1460,3.2,4672.0,10,96,Electric Motors & Drives,Low
+843,15.9,13403.7,4,106,Power Generators & Alternators,Medium
+1666,21.7,36152.2,8,61,Electric Motors & Drives,High
+1458,6.8,9914.4,12,184,Electric Motors & Drives,Medium
+1399,4.8,6715.2,8,191,Material Handling Equipment,Medium
+1675,4.4,7370.000000000001,6,437,Power Generators & Alternators,Medium
+449,8.1,3636.8999999999996,5,106,Material Handling Equipment,Low
+1235,4.0,4940.0,4,400,HVAC & Industrial Cooling,Medium
+1012,15.8,15989.6,6,124,General Industrial Equipment,Medium
+854,3.2,2732.8,7,101,HVAC & Industrial Cooling,Low
+1054,12.2,12858.8,5,10,General Industrial Equipment,Low
+596,21.9,13052.4,4,72,Material Handling Equipment,Medium
+400,18.3,7320.0,2,257,HVAC & Industrial Cooling,High
+965,14.3,13799.5,4,240,Power Generators & Alternators,High
+690,8.1,5589.0,5,176,Industrial Pumps & Fluid Systems,Low
+1484,14.5,21518.0,8,28,Material Handling Equipment,Low
+998,12.5,12475.0,6,40,General Industrial Equipment,Low
+1362,10.5,14301.0,6,342,Packaging & Processing Machinery,High
+1190,4.6,5474.0,5,130,General Industrial Equipment,Low
+231,19.7,4550.7,0,231,Packaging & Processing Machinery,High
+1489,11.0,16379.0,15,33,Electric Motors & Drives,Medium
+342,5.9,2017.8000000000002,4,78,HVAC & Industrial Cooling,Low
+146,9.4,1372.4,1,68,Packaging & Processing Machinery,Low
+1719,10.3,17705.7,8,123,General Industrial Equipment,High
+966,18.6,17967.600000000002,10,170,Electric Motors & Drives,High
+604,16.7,10086.8,1,229,Industrial Pumps & Fluid Systems,Medium
+273,17.4,4750.2,3,110,Power Generators & Alternators,Low
+566,2.2,1245.2,3,178,Power Generators & Alternators,Medium
+1655,10.3,17046.5,8,21,Power Generators & Alternators,Medium
+104,11.6,1206.3999999999999,0,104,Packaging & Processing Machinery,Low
+415,2.4,996.0,1,251,Industrial Pumps & Fluid Systems,Medium
+1263,7.2,9093.6,4,384,Packaging & Processing Machinery,High
+504,17.2,8668.8,3,148,HVAC & Industrial Cooling,Medium
+447,4.7,2100.9,3,106,Packaging & Processing Machinery,Low
+376,12.7,4775.2,0,376,Industrial Pumps & Fluid Systems,High
+1582,6.3,9966.6,4,156,Industrial Pumps & Fluid Systems,Medium
+669,2.2,1471.8000000000002,2,191,HVAC & Industrial Cooling,Low
+968,6.8,6582.4,8,66,Industrial Pumps & Fluid Systems,Low
+984,21.5,21156.0,5,51,General Industrial Equipment,Medium
+905,18.0,16290.0,5,208,Industrial Pumps & Fluid Systems,High
+792,21.2,16790.399999999998,3,40,Power Generators & Alternators,High
+1232,11.8,14537.6,5,189,General Industrial Equipment,Medium
+1235,4.2,5187.0,6,11,General Industrial Equipment,Low
+693,13.0,9009.0,3,297,HVAC & Industrial Cooling,High
+54,11.1,599.4,0,54,Air Compressors & Pneumatics,Low
+1233,18.9,23303.699999999997,8,147,Air Compressors & Pneumatics,Medium
+739,4.0,2956.0,6,114,Industrial Pumps & Fluid Systems,Low
+1554,11.8,18337.2,7,227,General Industrial Equipment,High
+1214,5.0,6070.0,12,84,Air Compressors & Pneumatics,Low
+206,8.5,1751.0,1,114,Air Compressors & Pneumatics,Low
+314,16.7,5243.8,5,29,Industrial Pumps & Fluid Systems,Low
+92,11.5,1058.0,1,29,Air Compressors & Pneumatics,Low
+1032,9.5,9804.0,7,136,Packaging & Processing Machinery,Low
+691,9.9,6840.900000000001,5,18,Electric Motors & Drives,Low
+695,11.2,7783.999999999999,5,209,HVAC & Industrial Cooling,Medium
+185,17.7,3274.5,1,24,Electric Motors & Drives,Low
+1522,19.8,30135.600000000002,6,235,Industrial Pumps & Fluid Systems,High
+1102,21.1,23252.2,7,114,Power Generators & Alternators,Medium
+996,17.7,17629.2,2,502,HVAC & Industrial Cooling,High
+878,8.3,7287.400000000001,1,328,Industrial Pumps & Fluid Systems,Medium
+1137,15.8,17964.600000000002,7,228,General Industrial Equipment,Medium
+1414,10.8,15271.2,7,286,Power Generators & Alternators,High
+718,7.1,5097.8,4,270,Electric Motors & Drives,Medium
+177,18.8,3327.6,1,134,Industrial Pumps & Fluid Systems,Medium
+1683,2.8,4712.4,7,350,General Industrial Equipment,Medium
+371,20.0,7420.0,2,205,HVAC & Industrial Cooling,Medium
+505,11.2,5656.0,1,378,HVAC & Industrial Cooling,High
+1116,14.7,16405.2,6,199,Material Handling Equipment,High
+1754,15.2,26660.8,8,381,General Industrial Equipment,High
+1413,19.9,28118.699999999997,5,428,Packaging & Processing Machinery,High
+590,14.7,8673.0,3,207,Air Compressors & Pneumatics,High
+356,14.3,5090.8,2,106,Power Generators & Alternators,Low
+1789,3.3,5903.7,5,504,General Industrial Equipment,High
+1194,12.4,14805.6,12,48,Material Handling Equipment,Low
+1019,5.0,5095.0,5,171,Air Compressors & Pneumatics,Medium
+244,16.7,4074.7999999999997,3,115,Air Compressors & Pneumatics,Low
+464,12.2,5660.799999999999,2,130,Industrial Pumps & Fluid Systems,Medium
+981,15.6,15303.6,5,271,Air Compressors & Pneumatics,High
+752,2.8,2105.6,5,203,Packaging & Processing Machinery,Medium
+1371,3.7,5072.7,4,138,HVAC & Industrial Cooling,Low
+61,16.3,994.3000000000001,0,61,Material Handling Equipment,Low
+699,3.4,2376.6,2,330,Air Compressors & Pneumatics,Medium
+314,3.4,1067.6,1,37,Industrial Pumps & Fluid Systems,Low
+1358,2.2,2987.6000000000004,11,109,Packaging & Processing Machinery,Low
+458,21.1,9663.800000000001,2,157,Electric Motors & Drives,High
+1530,16.8,25704.0,9,74,HVAC & Industrial Cooling,High
+315,9.1,2866.5,2,60,HVAC & Industrial Cooling,Low
+1197,7.9,9456.300000000001,6,314,Material Handling Equipment,Medium
+1477,9.0,13293.0,10,83,HVAC & Industrial Cooling,Low
+1072,17.5,18760.0,7,208,Air Compressors & Pneumatics,High
+47,15.2,714.4,0,47,Industrial Pumps & Fluid Systems,Low
+798,5.7,4548.6,3,201,HVAC & Industrial Cooling,Medium
+619,5.5,3404.5,3,198,HVAC & Industrial Cooling,Medium
+1424,4.0,5696.0,8,21,Electric Motors & Drives,Low
+1228,15.2,18665.6,6,248,Electric Motors & Drives,High
+1039,17.3,17974.7,6,90,Power Generators & Alternators,Medium
+223,7.3,1627.8999999999999,2,136,Packaging & Processing Machinery,Low
+531,2.4,1274.3999999999999,3,23,Air Compressors & Pneumatics,Low
+1017,3.6,3661.2000000000003,5,299,HVAC & Industrial Cooling,Medium
+1166,21.4,24952.399999999998,8,57,General Industrial Equipment,Medium
+143,7.9,1129.7,0,143,HVAC & Industrial Cooling,Low
+1275,17.4,22185.0,6,326,Industrial Pumps & Fluid Systems,High
+1731,14.5,25099.5,11,218,Power Generators & Alternators,High
+976,9.6,9369.6,9,44,Packaging & Processing Machinery,Low
+860,6.1,5246.0,2,128,General Industrial Equipment,Low
+1697,4.4,7466.8,8,74,Power Generators & Alternators,Low
+1317,14.3,18833.100000000002,5,324,Material Handling Equipment,High
+954,17.5,16695.0,4,251,Packaging & Processing Machinery,High
+84,14.9,1251.6000000000001,0,84,HVAC & Industrial Cooling,Low
+1696,12.6,21369.6,7,45,HVAC & Industrial Cooling,Medium
+829,2.8,2321.2,3,261,Packaging & Processing Machinery,Medium
+807,21.4,17269.8,4,252,HVAC & Industrial Cooling,High
+1511,18.0,27198.0,8,51,Air Compressors & Pneumatics,Medium
+191,7.9,1508.9,1,78,Packaging & Processing Machinery,Low
+1433,21.6,30952.800000000003,1,412,Power Generators & Alternators,High
+116,14.0,1624.0,1,48,Packaging & Processing Machinery,Low
+84,13.6,1142.3999999999999,0,84,General Industrial Equipment,Low
+1529,17.0,25993.0,5,78,HVAC & Industrial Cooling,High
+1231,18.2,22404.2,7,189,Air Compressors & Pneumatics,High
+1444,15.1,21804.399999999998,10,21,Air Compressors & Pneumatics,Medium
+1402,4.6,6449.2,10,92,Material Handling Equipment,Low
+1061,8.8,9336.800000000001,6,213,Power Generators & Alternators,Medium
+862,20.6,17757.2,5,45,Electric Motors & Drives,Medium
+342,6.5,2223.0,2,135,Electric Motors & Drives,Low
+788,9.4,7407.200000000001,6,72,Packaging & Processing Machinery,Low
+472,10.6,5003.2,3,85,Material Handling Equipment,Low
+357,10.8,3855.6000000000004,2,91,Industrial Pumps & Fluid Systems,Low
+1107,14.3,15830.1,5,316,Packaging & Processing Machinery,High
+790,20.9,16511.0,7,52,Material Handling Equipment,Medium
+1292,6.8,8785.6,7,43,Power Generators & Alternators,Low
+1282,4.4,5640.8,3,618,Power Generators & Alternators,Medium
+608,5.9,3587.2000000000003,0,608,Power Generators & Alternators,Medium
+1104,19.7,21748.8,6,58,Power Generators & Alternators,Medium
+1662,14.9,24763.8,10,155,Power Generators & Alternators,High
+1657,7.7,12758.9,9,134,Material Handling Equipment,Low
+1036,18.3,18958.8,3,198,Material Handling Equipment,High
+1317,19.2,25286.399999999998,6,66,Air Compressors & Pneumatics,High
+1471,18.9,27801.899999999998,8,118,General Industrial Equipment,High
+125,20.4,2550.0,1,14,Electric Motors & Drives,Low
+1141,7.0,7987.0,7,33,HVAC & Industrial Cooling,Low
+1131,17.1,19340.100000000002,6,230,Power Generators & Alternators,High
+1341,11.2,15019.199999999999,13,68,Industrial Pumps & Fluid Systems,Medium
+1173,18.8,22052.4,6,303,HVAC & Industrial Cooling,High
+843,16.6,13993.800000000001,5,19,Material Handling Equipment,Medium
+520,17.5,9100.0,3,174,Industrial Pumps & Fluid Systems,High
+481,15.1,7263.099999999999,5,135,Industrial Pumps & Fluid Systems,Low
+1553,5.5,8541.5,5,276,Industrial Pumps & Fluid Systems,High
+194,12.9,2502.6,2,33,Air Compressors & Pneumatics,Low
+211,21.7,4578.7,3,97,Material Handling Equipment,Medium
+498,20.7,10308.6,5,123,Industrial Pumps & Fluid Systems,Medium
+939,2.9,2723.1,5,30,Power Generators & Alternators,Low
+764,5.3,4049.2,8,157,Packaging & Processing Machinery,Medium
+852,4.6,3919.2,6,19,Industrial Pumps & Fluid Systems,Low
+973,16.5,16054.5,7,226,Air Compressors & Pneumatics,High
+36,18.4,662.4,0,36,HVAC & Industrial Cooling,Low
+359,6.3,2261.7,3,152,Material Handling Equipment,Medium
+804,12.1,9728.4,6,181,General Industrial Equipment,Medium
+1726,18.8,32448.800000000003,10,241,Air Compressors & Pneumatics,High
+180,16.7,3006.0,1,143,Industrial Pumps & Fluid Systems,Low
+1138,12.8,14566.400000000001,3,75,Material Handling Equipment,Low
+176,13.8,2428.8,2,85,Packaging & Processing Machinery,Low
+1677,12.2,20459.399999999998,10,288,Industrial Pumps & Fluid Systems,High
+1434,8.0,11472.0,10,22,Air Compressors & Pneumatics,Low
+944,13.3,12555.2,8,168,Electric Motors & Drives,High
+1601,15.8,25295.800000000003,3,25,Power Generators & Alternators,Medium
+1338,19.5,26091.0,6,306,General Industrial Equipment,High
+729,14.7,10716.3,4,229,HVAC & Industrial Cooling,High
+111,17.2,1909.1999999999998,0,111,Air Compressors & Pneumatics,Medium
+543,5.2,2823.6,3,266,Material Handling Equipment,Medium
+844,11.2,9452.8,3,376,General Industrial Equipment,High
+738,2.2,1623.6000000000001,1,238,General Industrial Equipment,Low
+1576,6.9,10874.400000000001,9,128,General Industrial Equipment,Medium
+775,16.5,12787.5,8,29,Industrial Pumps & Fluid Systems,Low
+1052,21.8,22933.600000000002,2,459,Power Generators & Alternators,High
+1439,4.0,5756.0,5,45,Industrial Pumps & Fluid Systems,Low
+736,10.0,7360.0,3,344,Material Handling Equipment,Medium
+500,18.0,9000.0,2,117,Industrial Pumps & Fluid Systems,Medium
+1172,6.1,7149.2,8,198,Electric Motors & Drives,Medium
+425,13.1,5567.5,1,187,Power Generators & Alternators,Medium
+1585,16.7,26469.5,6,105,Power Generators & Alternators,Medium
+290,14.3,4147.0,1,29,Material Handling Equipment,Low
+834,5.8,4837.2,4,173,HVAC & Industrial Cooling,Medium
+963,9.1,8763.3,3,391,Electric Motors & Drives,High
+1309,17.7,23169.3,10,106,Air Compressors & Pneumatics,High
+1787,13.1,23409.7,11,152,Industrial Pumps & Fluid Systems,High
+934,2.1,1961.4,3,71,Packaging & Processing Machinery,Low
+1279,17.2,21998.8,7,251,Industrial Pumps & Fluid Systems,High
+1106,2.7,2986.2000000000003,7,247,General Industrial Equipment,Medium
+969,16.9,16376.099999999999,6,140,Industrial Pumps & Fluid Systems,High
+1553,6.0,9318.0,8,102,Air Compressors & Pneumatics,Low
+1559,21.2,33050.799999999996,9,100,Industrial Pumps & Fluid Systems,High
+883,9.4,8300.2,4,142,Electric Motors & Drives,Low
+1417,8.5,12044.5,4,132,Electric Motors & Drives,Low
+1333,5.0,6665.0,5,424,Power Generators & Alternators,Medium
+622,8.1,5038.2,2,351,Material Handling Equipment,Medium
+743,19.5,14488.5,4,127,HVAC & Industrial Cooling,Medium
+1211,21.9,26520.899999999998,8,207,Packaging & Processing Machinery,High
+661,9.4,6213.400000000001,6,35,General Industrial Equipment,Low
+88,11.0,968.0,0,88,Industrial Pumps & Fluid Systems,Low
+1780,16.4,29191.999999999996,10,10,Industrial Pumps & Fluid Systems,Medium
+157,19.7,3092.9,1,16,Air Compressors & Pneumatics,Low
+765,13.9,10633.5,8,85,Material Handling Equipment,Medium
+750,9.8,7350.000000000001,6,96,Electric Motors & Drives,Low
+1168,10.3,12030.400000000001,9,162,Packaging & Processing Machinery,Medium
+1262,15.9,20065.8,12,103,Power Generators & Alternators,High
+555,2.1,1165.5,2,196,Electric Motors & Drives,Medium
+550,14.4,7920.0,0,550,General Industrial Equipment,High
+581,9.1,5287.099999999999,0,581,Material Handling Equipment,High
+266,17.9,4761.4,2,70,General Industrial Equipment,Medium
+1334,3.9,5202.599999999999,11,38,HVAC & Industrial Cooling,Low
+1412,13.8,19485.600000000002,10,104,Power Generators & Alternators,Medium
+1254,11.6,14546.4,8,50,HVAC & Industrial Cooling,Low
+1331,14.8,19698.8,6,156,Air Compressors & Pneumatics,Medium
+1288,3.3,4250.4,7,255,General Industrial Equipment,Medium
+523,13.6,7112.8,3,141,Air Compressors & Pneumatics,Low
+33,13.2,435.59999999999997,0,33,Industrial Pumps & Fluid Systems,Low
+695,13.2,9174.0,7,50,HVAC & Industrial Cooling,Low
+471,14.1,6641.099999999999,4,132,Material Handling Equipment,Low
+58,15.5,899.0,0,58,General Industrial Equipment,Low
+1162,18.1,21032.2,4,152,Packaging & Processing Machinery,High
+639,7.4,4728.6,4,191,Power Generators & Alternators,Medium
+1780,18.5,32930.0,10,201,Electric Motors & Drives,High
+834,12.0,10008.0,5,216,Material Handling Equipment,High
+104,3.5,364.0,1,59,Material Handling Equipment,Low
+867,3.2,2774.4,3,240,Air Compressors & Pneumatics,Low
+1199,8.7,10431.3,5,31,HVAC & Industrial Cooling,Low
+157,17.7,2778.9,1,155,General Industrial Equipment,Medium
+71,16.2,1150.2,0,71,General Industrial Equipment,Low
+1409,17.8,25080.2,3,601,Industrial Pumps & Fluid Systems,High
+70,12.3,861.0,0,70,Industrial Pumps & Fluid Systems,Low
+963,10.8,10400.400000000001,3,139,Power Generators & Alternators,Medium
+63,4.9,308.70000000000005,0,63,Air Compressors & Pneumatics,Low
+1070,8.6,9202.0,5,301,Material Handling Equipment,High
+1730,10.7,18511.0,14,29,General Industrial Equipment,Medium
+1206,3.8,4582.8,6,332,Packaging & Processing Machinery,Medium
+1027,6.4,6572.8,4,385,Air Compressors & Pneumatics,Medium
+1431,14.0,20034.0,10,167,Power Generators & Alternators,High
+617,16.7,10303.9,5,64,Power Generators & Alternators,Medium
+1652,22.0,36344.0,10,75,Air Compressors & Pneumatics,Medium
+1682,20.7,34817.4,8,236,Power Generators & Alternators,High
+371,14.9,5527.900000000001,1,35,Air Compressors & Pneumatics,Low
+56,10.4,582.4,0,56,Electric Motors & Drives,Low
+1340,14.7,19698.0,9,262,Air Compressors & Pneumatics,High
+675,17.7,11947.5,6,139,HVAC & Industrial Cooling,Medium
+760,4.4,3344.0000000000005,6,65,Air Compressors & Pneumatics,Low
+197,10.2,2009.3999999999999,1,43,Power Generators & Alternators,Low
+639,18.8,12013.2,7,65,General Industrial Equipment,Medium
+297,9.7,2880.8999999999996,1,64,HVAC & Industrial Cooling,Low
+850,13.4,11390.0,6,29,Power Generators & Alternators,Low
+484,13.8,6679.200000000001,2,315,Industrial Pumps & Fluid Systems,Medium
+935,5.7,5329.5,4,349,Industrial Pumps & Fluid Systems,Medium
+1738,9.2,15989.599999999999,10,162,General Industrial Equipment,Medium
+1454,8.7,12649.8,12,62,General Industrial Equipment,Low
+951,2.5,2377.5,6,120,HVAC & Industrial Cooling,Low
+1010,2.5,2525.0,4,213,Electric Motors & Drives,Low
+1529,18.6,28439.4,9,121,General Industrial Equipment,Medium
+731,7.5,5482.5,3,334,Industrial Pumps & Fluid Systems,Medium
+663,12.4,8221.2,2,267,Air Compressors & Pneumatics,High
+1611,8.0,12888.0,10,25,Power Generators & Alternators,Low
+1629,20.8,33883.200000000004,4,359,Industrial Pumps & Fluid Systems,High
+159,7.2,1144.8,1,54,Industrial Pumps & Fluid Systems,Low
+1049,10.6,11119.4,4,391,Electric Motors & Drives,High
+1416,19.5,27612.0,6,289,HVAC & Industrial Cooling,High
+1758,18.8,33050.4,14,124,HVAC & Industrial Cooling,High
+848,5.7,4833.6,3,167,Material Handling Equipment,Medium
+722,18.1,13068.2,3,258,Electric Motors & Drives,High
+1345,11.2,15063.999999999998,8,190,Air Compressors & Pneumatics,High
+1424,11.7,16660.8,6,200,HVAC & Industrial Cooling,High
+823,4.7,3868.1000000000004,6,148,Power Generators & Alternators,Low
+58,3.6,208.8,0,58,General Industrial Equipment,Low
+178,16.6,2954.8,1,87,Electric Motors & Drives,Medium
+1349,11.9,16053.1,12,160,General Industrial Equipment,High
+40,10.7,428.0,0,40,Industrial Pumps & Fluid Systems,Low
+1565,16.6,25979.000000000004,11,126,Power Generators & Alternators,Medium
+705,17.3,12196.5,0,705,Power Generators & Alternators,High
+1166,5.2,6063.2,11,89,Industrial Pumps & Fluid Systems,Low
+216,14.2,3067.2,0,216,Electric Motors & Drives,Medium
+836,4.7,3929.2000000000003,6,59,Industrial Pumps & Fluid Systems,Low
+773,17.0,13141.0,7,94,General Industrial Equipment,Medium
+1280,15.1,19328.0,3,13,Material Handling Equipment,Medium
+1363,21.1,28759.300000000003,7,326,Power Generators & Alternators,High
+127,3.4,431.8,0,127,Packaging & Processing Machinery,Low
+84,3.1,260.40000000000003,0,84,Packaging & Processing Machinery,Low
+652,7.6,4955.2,5,120,General Industrial Equipment,Low
+693,7.2,4989.6,3,343,Air Compressors & Pneumatics,Medium
+787,6.9,5430.3,2,142,HVAC & Industrial Cooling,Low
+435,20.1,8743.5,2,109,Industrial Pumps & Fluid Systems,Medium
+98,7.0,686.0,0,98,Industrial Pumps & Fluid Systems,Low
+1365,7.4,10101.0,6,181,Air Compressors & Pneumatics,Medium
+1342,17.2,23082.399999999998,6,296,Air Compressors & Pneumatics,High
+1601,11.0,17611.0,10,128,General Industrial Equipment,Medium
+780,17.5,13650.0,4,184,General Industrial Equipment,High
+1201,3.3,3963.2999999999997,3,551,Air Compressors & Pneumatics,Medium
+1520,11.8,17936.0,13,64,Power Generators & Alternators,Medium
+1792,2.7,4838.400000000001,11,205,General Industrial Equipment,Low
+1297,3.3,4280.099999999999,6,50,Material Handling Equipment,Low
+1544,20.1,31034.4,11,182,General Industrial Equipment,High
+987,4.8,4737.599999999999,4,339,Industrial Pumps & Fluid Systems,Medium
+1560,12.6,19656.0,7,228,General Industrial Equipment,High
+394,10.2,4018.7999999999997,0,394,Power Generators & Alternators,High
+511,8.9,4547.900000000001,3,217,Air Compressors & Pneumatics,Medium
+230,20.0,4600.0,0,230,Industrial Pumps & Fluid Systems,High
+183,2.4,439.2,3,39,General Industrial Equipment,Low
+1503,15.3,22995.9,3,749,Power Generators & Alternators,High
+1554,21.3,33100.200000000004,9,94,Material Handling Equipment,High
+102,13.2,1346.3999999999999,1,54,General Industrial Equipment,Low
+742,20.7,15359.4,4,254,Power Generators & Alternators,High
+325,3.0,975.0,5,54,Material Handling Equipment,Low
+1070,10.4,11128.0,8,88,Air Compressors & Pneumatics,Medium
+1694,7.2,12196.800000000001,11,221,General Industrial Equipment,Medium
+1270,16.6,21082.0,9,93,Material Handling Equipment,Medium
+90,21.6,1944.0000000000002,1,54,Industrial Pumps & Fluid Systems,Low
+968,7.1,6872.799999999999,7,192,Air Compressors & Pneumatics,Low
+1669,15.1,25201.899999999998,11,142,Industrial Pumps & Fluid Systems,High
+71,6.0,426.0,1,63,Packaging & Processing Machinery,Low
+54,13.3,718.2,0,54,Electric Motors & Drives,Low
+1092,11.3,12339.6,5,297,General Industrial Equipment,High
+160,21.4,3424.0,0,160,Material Handling Equipment,Medium
+1551,14.2,22024.199999999997,4,359,Electric Motors & Drives,High
+1282,9.0,11538.0,6,291,Electric Motors & Drives,Medium
+137,4.3,589.1,1,46,Material Handling Equipment,Low
+201,5.0,1005.0,2,22,Air Compressors & Pneumatics,Low
+1488,6.5,9672.0,8,206,General Industrial Equipment,Medium
+1531,7.0,10717.0,10,34,Packaging & Processing Machinery,Low
+131,19.0,2489.0,1,22,Industrial Pumps & Fluid Systems,Low
+895,13.2,11814.0,3,232,Power Generators & Alternators,Medium
+553,12.5,6912.5,2,29,Industrial Pumps & Fluid Systems,Low
+304,4.3,1307.2,2,81,Power Generators & Alternators,Low
+1666,19.2,31987.199999999997,9,210,Industrial Pumps & Fluid Systems,High
+1097,16.5,18100.5,7,124,Material Handling Equipment,High
+846,3.4,2876.4,5,198,Packaging & Processing Machinery,Medium
+986,16.2,15973.199999999999,8,216,General Industrial Equipment,High
+1070,12.9,13803.0,3,35,Power Generators & Alternators,Low
+359,3.6,1292.4,2,63,General Industrial Equipment,Low
+1622,11.2,18166.399999999998,7,179,General Industrial Equipment,High
+1550,11.7,18135.0,12,148,General Industrial Equipment,Medium
+41,5.3,217.29999999999998,0,41,HVAC & Industrial Cooling,Low
+1371,20.9,28653.899999999998,12,174,Air Compressors & Pneumatics,High
+1645,19.0,31255.0,9,20,Industrial Pumps & Fluid Systems,Medium
+245,15.4,3773.0,3,36,General Industrial Equipment,Low
+368,11.2,4121.599999999999,1,359,Industrial Pumps & Fluid Systems,Medium
+690,10.2,7037.999999999999,4,92,General Industrial Equipment,Low
+1134,15.0,17010.0,4,299,Power Generators & Alternators,High
+1780,12.9,22962.0,15,47,Air Compressors & Pneumatics,Medium
+1538,3.2,4921.6,7,96,Air Compressors & Pneumatics,Low
+403,12.3,4956.900000000001,1,330,Material Handling Equipment,Medium
+1005,18.1,18190.5,4,396,HVAC & Industrial Cooling,High
+739,11.2,8276.8,5,204,Material Handling Equipment,Medium
+1253,3.0,3759.0,6,165,Material Handling Equipment,Low
+1590,17.7,28143.0,13,151,Material Handling Equipment,High
+495,6.0,2970.0,0,495,Material Handling Equipment,Medium
+1142,7.2,8222.4,6,317,Material Handling Equipment,Medium
+1321,5.3,7001.3,6,295,Packaging & Processing Machinery,Medium
+1708,8.6,14688.8,4,378,Air Compressors & Pneumatics,Medium
+1624,17.1,27770.4,11,152,Material Handling Equipment,High
+518,12.4,6423.2,4,175,General Industrial Equipment,Medium
+1591,6.1,9705.099999999999,13,215,Air Compressors & Pneumatics,Medium
+76,19.6,1489.6000000000001,0,76,Air Compressors & Pneumatics,Medium
+1341,19.6,26283.600000000002,9,151,Electric Motors & Drives,High
+807,19.4,15655.8,4,194,Packaging & Processing Machinery,High
+1069,6.8,7269.2,8,196,Material Handling Equipment,Low
+740,11.0,8140.0,3,250,Industrial Pumps & Fluid Systems,High
+430,21.7,9331.0,3,17,Power Generators & Alternators,Medium
+1010,17.4,17574.0,5,81,HVAC & Industrial Cooling,Medium
+1139,2.5,2847.5,7,104,General Industrial Equipment,Low
+279,3.3,920.6999999999999,1,166,Industrial Pumps & Fluid Systems,Low
+420,11.3,4746.0,4,50,Packaging & Processing Machinery,Low
+364,20.2,7352.8,2,84,Power Generators & Alternators,Medium
+658,12.8,8422.4,3,310,Packaging & Processing Machinery,High
+1572,12.0,18864.0,14,22,General Industrial Equipment,Medium
+166,4.1,680.5999999999999,1,164,Air Compressors & Pneumatics,Medium
+912,15.1,13771.199999999999,5,284,Power Generators & Alternators,High
+717,18.4,13192.8,3,163,Air Compressors & Pneumatics,High
+1551,9.6,14889.599999999999,3,574,General Industrial Equipment,Medium
+856,17.5,14980.0,4,188,Industrial Pumps & Fluid Systems,High
+756,21.3,16102.800000000001,3,249,General Industrial Equipment,High
+1530,6.1,9333.0,9,146,Industrial Pumps & Fluid Systems,Medium
+623,12.5,7787.5,3,264,Power Generators & Alternators,Medium
+1276,7.7,9825.2,10,229,Power Generators & Alternators,Medium
+1019,17.9,18240.1,4,233,Material Handling Equipment,High
+401,13.6,5453.599999999999,2,189,Packaging & Processing Machinery,Medium
+964,14.7,14170.8,5,191,Material Handling Equipment,High
+1024,18.0,18432.0,7,12,Packaging & Processing Machinery,Medium
+431,9.9,4266.900000000001,1,252,Material Handling Equipment,Medium
+1496,20.3,30368.8,13,105,Air Compressors & Pneumatics,High
+1543,12.7,19596.1,10,206,Power Generators & Alternators,High
+644,5.2,3348.8,3,23,Industrial Pumps & Fluid Systems,Low
+1326,15.9,21083.4,5,129,Packaging & Processing Machinery,High
+1579,17.9,28264.1,10,278,General Industrial Equipment,High
+1212,8.3,10059.6,6,180,Packaging & Processing Machinery,High
+1205,19.1,23015.5,8,166,Industrial Pumps & Fluid Systems,High
+1024,20.1,20582.4,5,81,Material Handling Equipment,Medium
+649,7.5,4867.5,6,179,Packaging & Processing Machinery,Low
+217,21.7,4708.9,1,168,HVAC & Industrial Cooling,Medium
+1151,4.8,5524.8,1,456,Air Compressors & Pneumatics,Medium
+160,6.0,960.0,3,35,Power Generators & Alternators,Low
+834,5.7,4753.8,3,411,Industrial Pumps & Fluid Systems,Medium
+1224,19.9,24357.6,3,91,Power Generators & Alternators,Medium
+965,15.1,14571.5,6,66,HVAC & Industrial Cooling,Medium
+1015,5.0,5075.0,5,16,Packaging & Processing Machinery,Low
+212,10.8,2289.6000000000004,3,57,Packaging & Processing Machinery,Low
+1012,14.3,14471.6,1,601,General Industrial Equipment,High
+393,3.7,1454.1000000000001,1,384,HVAC & Industrial Cooling,Medium
+68,19.6,1332.8000000000002,1,65,Industrial Pumps & Fluid Systems,Low
+1580,18.1,28598.000000000004,6,325,General Industrial Equipment,High
+526,12.1,6364.599999999999,3,42,Air Compressors & Pneumatics,Low
+1569,21.3,33419.700000000004,5,513,General Industrial Equipment,High
+1402,10.4,14580.800000000001,6,124,Electric Motors & Drives,Low
+1011,21.7,21938.7,2,12,Industrial Pumps & Fluid Systems,Medium
+950,15.4,14630.0,4,13,Electric Motors & Drives,Low
+1450,14.7,21315.0,9,269,HVAC & Industrial Cooling,High
+751,5.3,3980.2999999999997,4,51,Material Handling Equipment,Low
+1214,19.6,23794.4,5,18,Electric Motors & Drives,Medium
+45,10.5,472.5,0,45,Air Compressors & Pneumatics,Low
+522,5.2,2714.4,4,60,General Industrial Equipment,Low
+1479,2.3,3401.7,7,154,Material Handling Equipment,Low
+1161,13.2,15325.199999999999,8,154,General Industrial Equipment,High
+923,12.5,11537.5,8,106,Electric Motors & Drives,Medium
+1503,16.4,24649.199999999997,8,285,General Industrial Equipment,High
+340,19.8,6732.0,1,151,HVAC & Industrial Cooling,Medium
+768,3.6,2764.8,6,31,Material Handling Equipment,Low
+1223,16.6,20301.800000000003,8,36,HVAC & Industrial Cooling,Medium
+575,5.7,3277.5,2,52,Electric Motors & Drives,Low
+443,19.2,8505.6,3,140,HVAC & Industrial Cooling,Medium
+280,18.4,5152.0,2,103,Air Compressors & Pneumatics,Low
+788,12.8,10086.400000000001,7,17,Electric Motors & Drives,Low
+1194,16.2,19342.8,9,95,Electric Motors & Drives,High
+1327,8.3,11014.1,10,98,Electric Motors & Drives,Low
+1469,11.4,16746.600000000002,10,261,Industrial Pumps & Fluid Systems,High
+1661,18.4,30562.399999999998,9,147,General Industrial Equipment,Medium
+1792,11.2,20070.399999999998,7,378,Industrial Pumps & Fluid Systems,High
+1092,9.2,10046.4,7,255,Industrial Pumps & Fluid Systems,Medium
+843,11.9,10031.7,4,30,Air Compressors & Pneumatics,Low
+58,18.6,1078.8000000000002,0,58,Material Handling Equipment,Low
+987,8.7,8586.9,7,240,General Industrial Equipment,Medium
+506,5.5,2783.0,1,417,HVAC & Industrial Cooling,Medium
+347,16.2,5621.4,1,274,Packaging & Processing Machinery,High
+274,18.5,5069.0,2,157,Electric Motors & Drives,Medium
+777,4.0,3108.0,6,193,HVAC & Industrial Cooling,Low
+726,6.8,4936.8,1,236,Electric Motors & Drives,Medium
+301,4.8,1444.8,5,45,Air Compressors & Pneumatics,Low
+1493,9.0,13437.0,6,45,Electric Motors & Drives,Low
+1292,11.0,14212.0,8,255,Industrial Pumps & Fluid Systems,High
+406,17.0,6902.0,4,82,General Industrial Equipment,Medium
+295,15.0,4425.0,1,159,Packaging & Processing Machinery,Low
+955,14.4,13752.0,5,10,Power Generators & Alternators,Low
+950,9.0,8550.0,5,78,Electric Motors & Drives,Medium
+1412,18.8,26545.600000000002,8,302,HVAC & Industrial Cooling,High
+369,11.4,4206.6,3,81,Industrial Pumps & Fluid Systems,Low
+418,21.6,9028.800000000001,6,115,Power Generators & Alternators,Medium
+606,14.7,8908.199999999999,1,406,Packaging & Processing Machinery,High
+1742,4.5,7839.0,5,93,Power Generators & Alternators,Low
+32,15.5,496.0,0,32,Industrial Pumps & Fluid Systems,Low
+1482,8.5,12597.0,10,237,General Industrial Equipment,Medium
+1195,15.7,18761.5,4,308,General Industrial Equipment,High
+405,3.4,1377.0,3,46,Material Handling Equipment,Low
+1723,5.5,9476.5,13,231,General Industrial Equipment,Medium
+353,19.1,6742.3,3,34,Material Handling Equipment,Low
+175,6.5,1137.5,0,175,Power Generators & Alternators,Medium
+322,18.7,6021.4,3,158,Air Compressors & Pneumatics,Medium
+1718,7.6,13056.8,8,178,HVAC & Industrial Cooling,Medium
+461,14.9,6868.900000000001,2,51,HVAC & Industrial Cooling,Low
+734,15.9,11670.6,2,267,Power Generators & Alternators,High
+978,12.3,12029.400000000001,6,205,Electric Motors & Drives,Medium
+614,8.1,4973.4,8,17,Electric Motors & Drives,Low
+428,6.3,2696.4,1,105,General Industrial Equipment,Low
+846,2.7,2284.2000000000003,4,326,HVAC & Industrial Cooling,Medium
+1397,8.1,11315.699999999999,7,23,HVAC & Industrial Cooling,Low
+993,15.1,14994.3,8,122,Material Handling Equipment,Medium
+1193,20.8,24814.4,5,86,Air Compressors & Pneumatics,High
+216,19.4,4190.4,1,30,Industrial Pumps & Fluid Systems,Low
+90,17.3,1557.0,0,90,Electric Motors & Drives,Medium
+968,17.8,17230.4,2,475,HVAC & Industrial Cooling,High
+1433,15.3,21924.9,6,329,Material Handling Equipment,High
+739,7.2,5320.8,4,169,Packaging & Processing Machinery,Low
+836,20.1,16803.600000000002,3,322,Material Handling Equipment,High
+1493,15.4,22992.2,7,128,Electric Motors & Drives,Medium
+1372,13.2,18110.399999999998,7,170,Electric Motors & Drives,High
+1355,4.2,5691.0,8,155,Material Handling Equipment,Low
+1397,10.9,15227.300000000001,9,172,Industrial Pumps & Fluid Systems,High
+40,11.2,448.0,0,40,Power Generators & Alternators,Low
+1115,19.3,21519.5,5,188,Electric Motors & Drives,High
+255,12.9,3289.5,0,255,Material Handling Equipment,High
+1206,9.6,11577.6,6,98,HVAC & Industrial Cooling,Medium
+1764,21.5,37926.0,13,246,Material Handling Equipment,High
+593,4.2,2490.6,3,232,Air Compressors & Pneumatics,Medium
+801,10.5,8410.5,10,19,Power Generators & Alternators,Low
+1624,2.8,4547.2,7,248,Packaging & Processing Machinery,Medium
+1637,16.8,27501.600000000002,10,43,Industrial Pumps & Fluid Systems,Medium
+1713,20.4,34945.2,8,176,General Industrial Equipment,High
+1628,7.6,12372.8,7,401,Packaging & Processing Machinery,Medium
+1363,19.2,26169.6,9,134,Power Generators & Alternators,High
+914,7.8,7129.2,6,233,Power Generators & Alternators,Medium
+1296,20.2,26179.2,11,166,Power Generators & Alternators,High
+1546,17.1,26436.600000000002,5,159,Packaging & Processing Machinery,High
+1419,18.1,25683.9,8,198,HVAC & Industrial Cooling,High
+1383,2.4,3319.2,6,52,Power Generators & Alternators,Low
+1160,21.3,24708.0,6,38,Material Handling Equipment,Medium
+255,16.5,4207.5,2,115,Packaging & Processing Machinery,Medium
+854,8.1,6917.4,5,129,General Industrial Equipment,Low
+247,18.6,4594.200000000001,0,247,Power Generators & Alternators,High
+966,7.6,7341.599999999999,6,40,Material Handling Equipment,Low
+782,19.5,15249.0,5,190,HVAC & Industrial Cooling,High
+535,4.3,2300.5,2,171,Air Compressors & Pneumatics,Low
+288,16.1,4636.8,2,137,HVAC & Industrial Cooling,Medium
+1570,12.8,20096.0,9,264,General Industrial Equipment,High
+83,3.9,323.7,2,47,Power Generators & Alternators,Low
+1100,6.8,7480.0,8,194,General Industrial Equipment,Low
+756,2.2,1663.2,4,263,Packaging & Processing Machinery,Medium
+718,11.4,8185.2,2,139,Electric Motors & Drives,Medium
+1574,8.0,12592.0,8,21,Power Generators & Alternators,Low
+1152,14.0,16128.0,9,44,Electric Motors & Drives,Medium
+1073,7.9,8476.7,6,207,Material Handling Equipment,High
+1626,8.0,13008.0,11,257,Air Compressors & Pneumatics,Medium
+1543,16.9,26076.699999999997,7,119,Industrial Pumps & Fluid Systems,High
+448,3.0,1344.0,4,81,General Industrial Equipment,Low
+719,20.1,14451.900000000001,5,158,HVAC & Industrial Cooling,High
+879,19.0,16701.0,5,254,Air Compressors & Pneumatics,High
+91,15.4,1401.4,0,91,Power Generators & Alternators,Low
+1198,13.9,16652.2,8,259,Electric Motors & Drives,High
+245,19.8,4851.0,0,245,HVAC & Industrial Cooling,High
+32,5.7,182.4,0,32,Electric Motors & Drives,Low
+189,3.6,680.4,0,189,Packaging & Processing Machinery,Medium
+1792,6.8,12185.6,12,172,Electric Motors & Drives,Medium
+810,17.9,14498.999999999998,4,57,Packaging & Processing Machinery,Low
+1173,2.7,3167.1000000000004,4,408,Material Handling Equipment,Medium
+922,13.7,12631.4,3,80,HVAC & Industrial Cooling,Medium
+1142,21.9,25009.8,7,143,HVAC & Industrial Cooling,Medium
+358,19.1,6837.8,1,248,Industrial Pumps & Fluid Systems,High
+609,12.4,7551.6,4,218,Power Generators & Alternators,Low
+1410,3.3,4653.0,7,77,Packaging & Processing Machinery,Low
+1663,18.6,30931.800000000003,8,287,Industrial Pumps & Fluid Systems,High
+1320,14.0,18480.0,7,41,Electric Motors & Drives,Medium
+1670,4.3,7181.0,6,132,Electric Motors & Drives,Low
+981,3.9,3825.9,10,31,Industrial Pumps & Fluid Systems,Low
+1376,20.2,27795.2,7,164,HVAC & Industrial Cooling,High
+664,15.4,10225.6,6,119,Electric Motors & Drives,Low
+1017,18.6,18916.2,8,24,General Industrial Equipment,Medium
+1594,19.6,31242.4,4,389,Material Handling Equipment,High
+1702,13.4,22806.8,11,124,Material Handling Equipment,Medium
+1248,12.3,15350.400000000001,1,1011,General Industrial Equipment,High
+950,10.6,10070.0,4,239,Industrial Pumps & Fluid Systems,Medium
+767,8.3,6366.1,4,261,General Industrial Equipment,High
+1385,10.7,14819.499999999998,10,18,Packaging & Processing Machinery,Low
+199,17.5,3482.5,0,199,Packaging & Processing Machinery,Medium
+550,14.0,7700.0,4,43,Industrial Pumps & Fluid Systems,Low
+1516,19.9,30168.399999999998,12,82,General Industrial Equipment,High
+69,10.9,752.1,0,69,Packaging & Processing Machinery,Low
+1590,14.1,22419.0,15,152,HVAC & Industrial Cooling,High
+1314,14.6,19184.399999999998,4,229,General Industrial Equipment,High
+1448,13.8,19982.4,7,284,HVAC & Industrial Cooling,High
+984,16.1,15842.400000000001,7,25,Packaging & Processing Machinery,Medium
+1279,6.7,8569.300000000001,6,84,Material Handling Equipment,Low
+1013,12.2,12358.599999999999,4,115,Packaging & Processing Machinery,Low
+1177,4.1,4825.7,3,145,HVAC & Industrial Cooling,Low
+1004,9.7,9738.8,4,83,Air Compressors & Pneumatics,Low
+67,11.8,790.6,0,67,Power Generators & Alternators,Low
+357,15.0,5355.0,4,27,Electric Motors & Drives,Low
+1304,21.0,27384.0,8,52,General Industrial Equipment,Medium
+1229,14.0,17206.0,6,59,Air Compressors & Pneumatics,Low
+1655,16.9,27969.499999999996,12,12,Packaging & Processing Machinery,Medium
+943,12.1,11410.3,8,68,Material Handling Equipment,Medium
+483,14.7,7100.099999999999,3,37,Industrial Pumps & Fluid Systems,Low
+66,3.4,224.4,1,55,Packaging & Processing Machinery,Low
+1369,7.1,9719.9,8,73,Material Handling Equipment,Medium
+1741,9.2,16017.199999999999,12,79,Power Generators & Alternators,Medium
+1002,11.4,11422.800000000001,7,56,Packaging & Processing Machinery,Low
+825,2.9,2392.5,6,151,HVAC & Industrial Cooling,Medium
+1002,4.8,4809.599999999999,7,144,Industrial Pumps & Fluid Systems,Low
+622,7.5,4665.0,3,211,Material Handling Equipment,Medium
+1167,21.4,24973.8,6,216,Material Handling Equipment,High
+1093,8.6,9399.8,9,168,Material Handling Equipment,Medium
+1354,11.6,15706.4,7,230,Power Generators & Alternators,High
+253,5.9,1492.7,1,115,Packaging & Processing Machinery,Low
+347,14.2,4927.4,2,90,Power Generators & Alternators,Low
+378,7.6,2872.7999999999997,5,60,General Industrial Equipment,Low
+144,6.1,878.4,0,144,Electric Motors & Drives,Low
+727,12.3,8942.1,2,294,Electric Motors & Drives,High
+1376,2.1,2889.6,10,122,General Industrial Equipment,Low
+1621,2.2,3566.2000000000003,6,408,Packaging & Processing Machinery,Medium
+1093,6.4,6995.200000000001,4,393,HVAC & Industrial Cooling,Medium
+69,2.7,186.3,0,69,Power Generators & Alternators,Low
+1342,4.2,5636.400000000001,6,355,Industrial Pumps & Fluid Systems,Medium
+1315,8.8,11572.000000000002,5,213,Material Handling Equipment,Medium
+245,18.1,4434.5,1,34,Material Handling Equipment,Low
+1200,13.4,16080.0,7,50,Packaging & Processing Machinery,Medium
+365,12.3,4489.5,1,78,HVAC & Industrial Cooling,Low
+1221,7.9,9645.9,6,13,Electric Motors & Drives,Low
+121,20.6,2492.6000000000004,0,121,Electric Motors & Drives,Low
+382,9.9,3781.8,1,249,Material Handling Equipment,Medium
+600,3.7,2220.0,4,114,Packaging & Processing Machinery,Low
+1624,14.3,23223.2,7,40,Power Generators & Alternators,Low
+845,4.3,3633.5,6,140,Electric Motors & Drives,Low
+1734,8.9,15432.6,10,126,Power Generators & Alternators,Medium
+810,12.1,9801.0,2,331,HVAC & Industrial Cooling,High
+392,19.5,7644.0,4,97,Electric Motors & Drives,Low
+586,11.9,6973.400000000001,3,212,Electric Motors & Drives,Medium
+1398,16.0,22368.0,6,33,Air Compressors & Pneumatics,Medium
+1746,21.9,38237.399999999994,15,108,Electric Motors & Drives,Medium
+1223,4.6,5625.799999999999,5,114,General Industrial Equipment,Low
+385,7.5,2887.5,0,385,Industrial Pumps & Fluid Systems,Medium
+220,9.9,2178.0,1,28,General Industrial Equipment,Low
+1720,10.4,17888.0,9,331,Packaging & Processing Machinery,High
+451,10.2,4600.2,3,69,Packaging & Processing Machinery,Low
+729,20.2,14725.8,4,24,Power Generators & Alternators,Low
+36,16.3,586.8000000000001,0,36,General Industrial Equipment,Low
+162,14.2,2300.4,1,94,General Industrial Equipment,Low
+586,8.2,4805.2,4,172,General Industrial Equipment,Medium
+855,18.5,15817.5,6,206,HVAC & Industrial Cooling,High
+790,21.1,16669.0,2,244,Electric Motors & Drives,High
+1084,18.4,19945.6,7,15,Industrial Pumps & Fluid Systems,High
+564,2.0,1128.0,3,67,Power Generators & Alternators,Low
+455,14.7,6688.5,2,154,General Industrial Equipment,Medium
+1447,3.0,4341.0,4,563,General Industrial Equipment,Medium
+701,7.2,5047.2,2,359,Air Compressors & Pneumatics,Medium
+392,3.2,1254.4,1,209,Power Generators & Alternators,Low
+1490,14.1,21009.0,8,183,General Industrial Equipment,High
+1723,15.7,27051.1,12,208,Power Generators & Alternators,High
+1604,4.3,6897.2,11,207,Electric Motors & Drives,Medium
+111,9.7,1076.6999999999998,1,77,Air Compressors & Pneumatics,Low
+385,11.1,4273.5,1,344,Power Generators & Alternators,High
+1311,9.4,12323.4,9,104,Industrial Pumps & Fluid Systems,Medium
+1771,4.4,7792.400000000001,9,226,Industrial Pumps & Fluid Systems,Low
+618,10.4,6427.2,1,362,Packaging & Processing Machinery,High
+1577,17.0,26809.0,9,189,Air Compressors & Pneumatics,High
+324,3.4,1101.6,2,172,Air Compressors & Pneumatics,Medium
+1277,3.6,4597.2,6,128,Packaging & Processing Machinery,Low
+1578,9.1,14359.8,7,334,Power Generators & Alternators,High
+1099,20.8,22859.2,8,142,Air Compressors & Pneumatics,Medium
+1720,15.4,26488.0,6,237,Industrial Pumps & Fluid Systems,High
+1166,15.6,18189.6,10,154,Industrial Pumps & Fluid Systems,High
+1286,9.2,11831.199999999999,8,151,General Industrial Equipment,Medium
+46,13.9,639.4,1,38,Electric Motors & Drives,Low
+389,2.2,855.8000000000001,2,145,Air Compressors & Pneumatics,Low
+1276,14.7,18757.2,3,369,Power Generators & Alternators,High
+895,20.3,18168.5,5,266,Packaging & Processing Machinery,High
+729,14.3,10424.7,4,174,Packaging & Processing Machinery,High
+477,19.5,9301.5,1,230,Power Generators & Alternators,High
+885,16.5,14602.5,6,78,HVAC & Industrial Cooling,Medium
+394,4.4,1733.6000000000001,0,394,Material Handling Equipment,Medium
+704,20.0,14080.0,4,233,Electric Motors & Drives,High
+1037,3.3,3422.1,6,133,Packaging & Processing Machinery,Low
+1379,12.7,17513.3,9,21,Air Compressors & Pneumatics,Medium
+496,4.8,2380.7999999999997,3,61,Electric Motors & Drives,Low
+443,2.2,974.6,6,10,Air Compressors & Pneumatics,Low
+1508,10.4,15683.2,7,144,HVAC & Industrial Cooling,Medium
+615,7.9,4858.5,0,615,Industrial Pumps & Fluid Systems,High
+1286,11.7,15046.199999999999,7,154,Electric Motors & Drives,High
+1277,13.5,17239.5,4,136,General Industrial Equipment,Medium
+1023,2.9,2966.7,7,235,Packaging & Processing Machinery,Low
+1465,4.5,6592.5,14,180,Electric Motors & Drives,Low
+601,13.2,7933.2,3,80,Electric Motors & Drives,Low
+364,8.9,3239.6,4,26,Electric Motors & Drives,Low
+1275,16.6,21165.0,7,196,Material Handling Equipment,High
+66,15.0,990.0,0,66,Electric Motors & Drives,Low
+1018,18.9,19240.199999999997,9,12,Air Compressors & Pneumatics,Medium
+307,15.8,4850.6,0,307,Industrial Pumps & Fluid Systems,High
+1249,10.6,13239.4,5,294,HVAC & Industrial Cooling,High
+945,15.5,14647.5,3,31,Power Generators & Alternators,Low
+513,7.5,3847.5,5,63,Electric Motors & Drives,Low
+1295,8.1,10489.5,4,372,Packaging & Processing Machinery,High
+1377,17.8,24510.600000000002,6,255,Electric Motors & Drives,High
+760,10.9,8284.0,4,243,Packaging & Processing Machinery,High
+221,18.0,3978.0,1,78,Air Compressors & Pneumatics,Medium
+1070,18.4,19688.0,6,167,Packaging & Processing Machinery,High
+553,19.2,10617.6,3,160,General Industrial Equipment,High
+947,20.3,19224.100000000002,5,222,Power Generators & Alternators,High
+430,10.6,4558.0,4,129,Industrial Pumps & Fluid Systems,Low
+915,8.4,7686.0,6,227,Packaging & Processing Machinery,Medium
+734,13.6,9982.4,5,56,Packaging & Processing Machinery,Medium
+51,9.4,479.40000000000003,0,51,Industrial Pumps & Fluid Systems,Low
+503,14.0,7042.0,4,158,Power Generators & Alternators,Medium
+1173,16.1,18885.300000000003,2,672,Electric Motors & Drives,High
+239,15.8,3776.2000000000003,2,30,Packaging & Processing Machinery,Low
+335,9.5,3182.5,1,266,Industrial Pumps & Fluid Systems,Medium
+1323,5.3,7011.9,6,26,General Industrial Equipment,Low
+733,10.6,7769.8,3,60,General Industrial Equipment,Low
+716,4.9,3508.4,1,456,Air Compressors & Pneumatics,Medium
+314,19.8,6217.2,2,23,Industrial Pumps & Fluid Systems,Low
+745,8.9,6630.5,4,92,Air Compressors & Pneumatics,Low
+1729,5.1,8817.9,5,271,General Industrial Equipment,High
+792,2.5,1980.0,6,118,Power Generators & Alternators,Low
+1280,14.9,19072.0,8,58,Electric Motors & Drives,Low
+977,14.7,14361.9,6,15,Industrial Pumps & Fluid Systems,Low
+410,8.8,3608.0000000000005,3,126,HVAC & Industrial Cooling,Low
+489,3.4,1662.6,5,127,General Industrial Equipment,Low
+1060,10.2,10812.0,3,462,General Industrial Equipment,High
+58,8.2,475.59999999999997,0,58,HVAC & Industrial Cooling,Low
+936,15.5,14508.0,4,272,Material Handling Equipment,High
+1086,14.1,15312.6,2,650,General Industrial Equipment,High
+1699,9.3,15800.7,6,406,Packaging & Processing Machinery,High
+908,6.4,5811.200000000001,2,36,Power Generators & Alternators,Low
+108,21.8,2354.4,2,16,Industrial Pumps & Fluid Systems,Low
+976,11.1,10833.6,4,381,HVAC & Industrial Cooling,High
+488,15.8,7710.400000000001,0,488,Packaging & Processing Machinery,High
+599,4.8,2875.2,3,106,HVAC & Industrial Cooling,Low
+1591,11.7,18614.699999999997,9,26,Industrial Pumps & Fluid Systems,Medium
+1535,2.6,3991.0,9,182,Air Compressors & Pneumatics,Low
+1483,12.1,17944.3,8,110,Industrial Pumps & Fluid Systems,Medium
+767,21.3,16337.1,0,767,Material Handling Equipment,High
+1338,9.7,12978.599999999999,6,195,Industrial Pumps & Fluid Systems,Medium
+545,2.8,1526.0,1,224,Industrial Pumps & Fluid Systems,Low
+1152,2.6,2995.2000000000003,10,38,Material Handling Equipment,Low
+426,9.8,4174.8,1,111,Power Generators & Alternators,Low
+1542,5.2,8018.400000000001,8,132,General Industrial Equipment,Low
+68,2.5,170.0,0,68,Industrial Pumps & Fluid Systems,Low
+1324,17.1,22640.4,6,63,Material Handling Equipment,High
+916,11.2,10259.199999999999,5,292,Packaging & Processing Machinery,High
+826,7.8,6442.8,4,111,Air Compressors & Pneumatics,Low
+186,20.0,3720.0,0,186,Air Compressors & Pneumatics,Medium
+1128,4.3,4850.4,6,126,Industrial Pumps & Fluid Systems,Low
+913,21.1,19264.300000000003,7,113,Power Generators & Alternators,Medium
+1183,8.3,9818.900000000001,10,54,Power Generators & Alternators,Low
+1740,19.8,34452.0,7,123,Packaging & Processing Machinery,Medium
+1003,14.1,14142.3,7,96,Industrial Pumps & Fluid Systems,Medium
+1137,18.5,21034.5,5,40,Air Compressors & Pneumatics,Medium
+1075,21.7,23327.5,10,173,Power Generators & Alternators,High
+1512,7.8,11793.6,8,198,Industrial Pumps & Fluid Systems,Medium
+1592,21.2,33750.4,8,302,HVAC & Industrial Cooling,High
+1760,9.8,17248.0,7,204,Power Generators & Alternators,High
+878,9.7,8516.599999999999,6,45,Material Handling Equipment,Low
+1435,8.8,12628.000000000002,7,270,HVAC & Industrial Cooling,Medium
+777,12.8,9945.6,5,183,General Industrial Equipment,High
+1493,5.1,7614.299999999999,10,216,Power Generators & Alternators,Medium
+1657,13.1,21706.7,13,61,Air Compressors & Pneumatics,Medium
+1018,12.8,13030.400000000001,6,58,Electric Motors & Drives,Low
+50,17.2,860.0,1,15,HVAC & Industrial Cooling,Low
+332,18.7,6208.4,1,233,General Industrial Equipment,Medium
+898,10.8,9698.400000000001,7,32,Packaging & Processing Machinery,Low
+113,8.0,904.0,1,26,Packaging & Processing Machinery,Low
+1712,7.2,12326.4,7,119,Air Compressors & Pneumatics,Low
+1506,5.9,8885.4,9,221,Power Generators & Alternators,Medium
+1440,3.2,4608.0,9,50,Industrial Pumps & Fluid Systems,Low
+1560,8.8,13728.000000000002,9,181,Power Generators & Alternators,Medium
+1310,7.4,9694.0,9,247,Air Compressors & Pneumatics,High
+599,21.3,12758.7,1,315,Packaging & Processing Machinery,High
+963,13.2,12711.599999999999,7,61,Power Generators & Alternators,Medium
+1580,8.9,14062.0,4,591,Packaging & Processing Machinery,High
+1215,13.6,16524.0,4,205,HVAC & Industrial Cooling,High
+1216,4.8,5836.8,7,160,General Industrial Equipment,Medium
+1038,10.9,11314.2,5,118,Industrial Pumps & Fluid Systems,Medium
+822,14.5,11919.0,5,127,HVAC & Industrial Cooling,Medium
+821,11.8,9687.800000000001,1,616,Packaging & Processing Machinery,High
+1577,10.0,15770.0,4,565,Packaging & Processing Machinery,High
+1324,21.9,28995.6,9,189,Electric Motors & Drives,High
+521,19.6,10211.6,4,76,Electric Motors & Drives,Medium
+237,14.5,3436.5,2,76,HVAC & Industrial Cooling,Low
+1592,13.4,21332.8,11,215,Material Handling Equipment,High
+1637,14.4,23572.8,9,283,HVAC & Industrial Cooling,High
+1113,6.0,6678.0,8,164,Electric Motors & Drives,Medium
+459,9.9,4544.1,1,188,Packaging & Processing Machinery,Medium
+1014,2.8,2839.2,3,69,Air Compressors & Pneumatics,Low
+1710,11.5,19665.0,9,83,HVAC & Industrial Cooling,Medium
+1658,12.9,21388.2,9,58,Packaging & Processing Machinery,Medium
+1362,6.6,8989.199999999999,5,280,Air Compressors & Pneumatics,Medium
+549,21.3,11693.7,4,82,Air Compressors & Pneumatics,Medium
+620,20.2,12524.0,4,205,Electric Motors & Drives,High
+1080,16.4,17712.0,2,188,HVAC & Industrial Cooling,High
+1739,12.7,22085.3,8,57,Power Generators & Alternators,Medium
+1615,19.4,31330.999999999996,9,81,Industrial Pumps & Fluid Systems,High
+228,4.6,1048.8,0,228,Electric Motors & Drives,Medium
+416,17.8,7404.8,6,10,Electric Motors & Drives,Low
+378,4.5,1701.0,4,144,Power Generators & Alternators,Low
+989,17.9,17703.1,8,62,Industrial Pumps & Fluid Systems,High
+722,7.5,5415.0,3,168,Packaging & Processing Machinery,Medium
+1589,19.5,30985.5,7,283,Material Handling Equipment,High
+407,20.9,8506.3,2,39,HVAC & Industrial Cooling,Medium
+928,5.0,4640.0,6,106,Material Handling Equipment,Low
+945,11.3,10678.5,5,260,Packaging & Processing Machinery,High
+1611,21.6,34797.600000000006,8,16,General Industrial Equipment,Medium
+556,11.7,6505.2,4,101,Electric Motors & Drives,Low
+1206,19.3,23275.8,12,122,Industrial Pumps & Fluid Systems,High
+763,13.8,10529.4,3,268,Electric Motors & Drives,High
+235,9.5,2232.5,0,235,Air Compressors & Pneumatics,Medium
+484,7.7,3726.8,4,116,Electric Motors & Drives,Low
+1326,6.1,8088.599999999999,6,72,Electric Motors & Drives,Low
+1289,17.2,22170.8,3,399,Packaging & Processing Machinery,High
+1793,9.7,17392.1,6,488,Packaging & Processing Machinery,High
+550,12.2,6710.0,1,367,Packaging & Processing Machinery,High
+1731,11.8,20425.800000000003,8,280,Material Handling Equipment,High
+1046,13.5,14121.0,6,208,Air Compressors & Pneumatics,High
+985,19.3,19010.5,6,155,General Industrial Equipment,High
+755,21.6,16308.000000000002,7,159,General Industrial Equipment,High
+1043,10.2,10638.599999999999,5,70,Packaging & Processing Machinery,Medium
+530,18.6,9858.0,2,129,Industrial Pumps & Fluid Systems,Medium
+146,17.3,2525.8,0,146,Material Handling Equipment,Low
+415,13.5,5602.5,2,70,Power Generators & Alternators,Low
+1397,21.1,29476.7,4,318,Industrial Pumps & Fluid Systems,High
+613,6.0,3678.0,5,35,HVAC & Industrial Cooling,Low
+424,4.2,1780.8000000000002,1,124,HVAC & Industrial Cooling,Low
+1117,19.1,21334.7,8,228,Industrial Pumps & Fluid Systems,High
+1770,10.8,19116.0,7,49,Packaging & Processing Machinery,Medium
+750,18.9,14174.999999999998,5,97,Power Generators & Alternators,Medium
+101,19.9,2009.8999999999999,1,17,Power Generators & Alternators,Low
+303,3.2,969.6,3,30,Material Handling Equipment,Low
+1373,19.7,27048.1,6,308,Power Generators & Alternators,High
+367,11.0,4037.0,5,30,HVAC & Industrial Cooling,Low
+1419,12.2,17311.8,12,140,Air Compressors & Pneumatics,Medium
+1548,14.5,22446.0,8,40,Packaging & Processing Machinery,Medium
+636,20.5,13038.0,2,256,Power Generators & Alternators,High
+195,2.4,468.0,3,36,Material Handling Equipment,Low
+1597,11.5,18365.5,14,36,HVAC & Industrial Cooling,Medium
+40,15.8,632.0,0,40,Air Compressors & Pneumatics,Low
+1354,16.5,22341.0,6,82,Electric Motors & Drives,High
+758,15.9,12052.2,7,106,Electric Motors & Drives,Medium
+830,4.7,3901.0,7,170,Air Compressors & Pneumatics,Low
+131,8.0,1048.0,0,131,HVAC & Industrial Cooling,Low
+1478,9.2,13597.599999999999,12,99,Material Handling Equipment,Low
+1445,18.1,26154.500000000004,4,485,Air Compressors & Pneumatics,High
+808,7.6,6140.799999999999,5,221,Packaging & Processing Machinery,Medium
+243,6.2,1506.6000000000001,1,85,Packaging & Processing Machinery,Low
+1744,21.1,36798.4,10,152,Electric Motors & Drives,High
+1141,2.2,2510.2000000000003,8,43,Power Generators & Alternators,Low
+1606,22.0,35332.0,7,345,Material Handling Equipment,High
+430,15.5,6665.0,2,13,Electric Motors & Drives,Low
+617,18.6,11476.2,3,107,Power Generators & Alternators,Medium
+918,7.9,7252.200000000001,3,375,Power Generators & Alternators,Medium
+1099,2.3,2527.7,6,226,General Industrial Equipment,Medium
+1725,16.8,28980.0,6,472,Packaging & Processing Machinery,High
+1516,18.7,28349.2,5,37,HVAC & Industrial Cooling,Medium
+621,16.8,10432.800000000001,1,395,Industrial Pumps & Fluid Systems,High
+1363,4.9,6678.700000000001,5,282,HVAC & Industrial Cooling,High
+1139,17.1,19476.9,10,67,Industrial Pumps & Fluid Systems,Medium
+121,17.4,2105.3999999999996,0,121,Air Compressors & Pneumatics,Low
+1713,15.2,26037.6,14,136,Packaging & Processing Machinery,High
+702,17.3,12144.6,5,211,Power Generators & Alternators,High
+743,18.9,14042.699999999999,3,18,Material Handling Equipment,Low
+965,14.3,13799.5,6,97,Industrial Pumps & Fluid Systems,Low
+271,3.8,1029.8,0,271,HVAC & Industrial Cooling,Medium
+31,11.8,365.8,0,31,Power Generators & Alternators,Low
+254,3.6,914.4,2,71,Industrial Pumps & Fluid Systems,Low
+830,10.2,8466.0,3,28,Industrial Pumps & Fluid Systems,Low
+1798,10.1,18159.8,5,116,General Industrial Equipment,High
+618,3.3,2039.3999999999999,4,211,Industrial Pumps & Fluid Systems,Low
+145,9.0,1305.0,0,145,Material Handling Equipment,Low
+1719,4.2,7219.8,8,320,Packaging & Processing Machinery,Medium
+947,18.2,17235.399999999998,3,421,Material Handling Equipment,High
+1156,21.0,24276.0,7,239,Electric Motors & Drives,High
+223,3.4,758.1999999999999,0,223,Power Generators & Alternators,Low
+1219,21.1,25720.9,8,121,Packaging & Processing Machinery,High
+900,12.5,11250.0,3,229,General Industrial Equipment,Medium
+119,8.0,952.0,0,119,Packaging & Processing Machinery,Low
+1739,3.5,6086.5,11,132,Packaging & Processing Machinery,Low
+151,12.0,1812.0,1,74,HVAC & Industrial Cooling,Low
+172,17.9,3078.7999999999997,0,172,Packaging & Processing Machinery,High
+1023,16.1,16470.300000000003,7,133,General Industrial Equipment,High
+135,3.0,405.0,1,12,Material Handling Equipment,Low
+916,3.5,3206.0,3,216,Packaging & Processing Machinery,Low
+457,10.1,4615.7,3,189,Air Compressors & Pneumatics,Low
+1358,7.9,10728.2,7,30,Power Generators & Alternators,Low
+346,6.6,2283.6,3,46,Packaging & Processing Machinery,Low
+664,7.6,5046.4,4,24,Power Generators & Alternators,Low
+38,18.1,687.8000000000001,0,38,Air Compressors & Pneumatics,Low
+803,20.6,16541.800000000003,4,215,Air Compressors & Pneumatics,High
+1126,10.1,11372.6,4,211,Power Generators & Alternators,Medium
+1412,20.1,28381.2,8,129,Industrial Pumps & Fluid Systems,High
+252,8.4,2116.8,2,146,Electric Motors & Drives,Low
+1469,11.5,16893.5,5,309,HVAC & Industrial Cooling,High
+582,6.5,3783.0,2,304,Industrial Pumps & Fluid Systems,Medium
+1423,14.8,21060.4,5,398,Industrial Pumps & Fluid Systems,High
+745,21.6,16092.000000000002,6,34,Material Handling Equipment,Medium
+1317,14.1,18569.7,5,321,HVAC & Industrial Cooling,High
+1743,9.2,16035.599999999999,15,130,HVAC & Industrial Cooling,Medium
+1371,15.0,20565.0,7,99,Industrial Pumps & Fluid Systems,Medium
+1137,4.5,5116.5,6,209,Packaging & Processing Machinery,Low
+1371,19.8,27145.8,7,189,Material Handling Equipment,High
+140,12.1,1694.0,1,98,Material Handling Equipment,Low
+280,11.0,3080.0,1,85,Air Compressors & Pneumatics,Low
+412,13.7,5644.4,3,146,General Industrial Equipment,Low
+36,14.5,522.0,1,19,HVAC & Industrial Cooling,Low
+488,3.4,1659.2,3,19,Industrial Pumps & Fluid Systems,Low
+1137,15.7,17850.899999999998,3,210,Air Compressors & Pneumatics,High
+237,6.8,1611.6,1,71,Power Generators & Alternators,Low
+929,16.3,15142.7,6,99,Electric Motors & Drives,High
+1443,18.5,26695.5,8,228,General Industrial Equipment,High
+1367,18.1,24742.7,8,69,General Industrial Equipment,Medium
+51,13.1,668.1,0,51,General Industrial Equipment,Low
+439,12.4,5443.6,1,156,Material Handling Equipment,Medium
+924,4.9,4527.6,7,116,Power Generators & Alternators,Low
+544,17.5,9520.0,3,47,General Industrial Equipment,Low
+1180,7.4,8732.0,9,143,Power Generators & Alternators,Medium
+838,11.9,9972.2,5,230,Packaging & Processing Machinery,Medium
+1753,7.7,13498.1,5,511,General Industrial Equipment,High
+903,4.7,4244.1,6,142,Electric Motors & Drives,Low
+43,14.6,627.8,0,43,Power Generators & Alternators,Low
+1000,3.1,3100.0,6,62,Power Generators & Alternators,Low
+1007,17.0,17119.0,6,71,Electric Motors & Drives,High
+1043,8.4,8761.2,4,32,General Industrial Equipment,Low
+1065,2.0,2130.0,6,53,Electric Motors & Drives,Low
+116,12.2,1415.1999999999998,0,116,Power Generators & Alternators,Low
+1577,2.9,4573.3,12,61,Electric Motors & Drives,Low
+938,7.5,7035.0,2,567,Power Generators & Alternators,Medium
+1590,16.1,25599.000000000004,13,156,Power Generators & Alternators,High
+1354,3.3,4468.2,7,225,Packaging & Processing Machinery,Low
+1296,18.8,24364.8,9,93,Industrial Pumps & Fluid Systems,Medium
+151,2.1,317.1,0,151,Power Generators & Alternators,Medium
+1200,6.9,8280.0,5,56,General Industrial Equipment,Low
+1620,16.8,27216.0,15,100,Air Compressors & Pneumatics,High
+779,8.3,6465.700000000001,6,61,Material Handling Equipment,Low
+1409,4.0,5636.0,10,33,HVAC & Industrial Cooling,Low
+714,9.2,6568.799999999999,5,154,Industrial Pumps & Fluid Systems,Medium
+1786,7.4,13216.400000000001,14,98,Industrial Pumps & Fluid Systems,Low
+1684,18.9,31827.6,5,183,Industrial Pumps & Fluid Systems,High
+338,8.3,2805.4,1,73,Packaging & Processing Machinery,Low
+724,17.8,12887.2,3,128,Power Generators & Alternators,Medium
+317,19.8,6276.6,2,165,Packaging & Processing Machinery,Medium
+336,10.7,3595.2,4,59,Power Generators & Alternators,Low
+1647,20.2,33269.4,13,73,General Industrial Equipment,High
+943,9.5,8958.5,7,165,Packaging & Processing Machinery,Medium
+1776,21.3,37828.8,9,351,Packaging & Processing Machinery,High
+691,3.8,2625.7999999999997,3,65,Material Handling Equipment,Low
+578,15.7,9074.6,6,68,Air Compressors & Pneumatics,Medium
+1405,11.9,16719.5,5,398,Packaging & Processing Machinery,High
+341,9.8,3341.8,0,341,Material Handling Equipment,Medium
+902,14.7,13259.4,9,179,Electric Motors & Drives,High
+1112,16.1,17903.2,3,390,Air Compressors & Pneumatics,High
+1696,2.1,3561.6000000000004,7,229,General Industrial Equipment,Low
+953,5.3,5050.9,5,194,Packaging & Processing Machinery,Medium
+1767,16.3,28802.100000000002,9,56,HVAC & Industrial Cooling,Medium
+784,15.3,11995.2,2,469,Industrial Pumps & Fluid Systems,High
+64,21.3,1363.2,0,64,Electric Motors & Drives,Medium
+474,17.2,8152.799999999999,3,130,Electric Motors & Drives,Medium
+122,21.0,2562.0,2,34,General Industrial Equipment,Low
+1260,16.1,20286.0,12,111,Material Handling Equipment,High
+382,8.0,3056.0,2,53,Electric Motors & Drives,Low
+932,4.1,3821.2,5,24,Air Compressors & Pneumatics,Low
+1385,17.6,24376.000000000004,7,245,Packaging & Processing Machinery,High
+891,14.9,13275.9,7,114,Packaging & Processing Machinery,Medium
+1778,3.0,5334.0,14,60,HVAC & Industrial Cooling,Low
+188,9.2,1729.6,2,62,General Industrial Equipment,Low
+986,21.1,20804.600000000002,7,43,Industrial Pumps & Fluid Systems,Medium
+53,12.0,636.0,0,53,Material Handling Equipment,Low
+433,10.7,4633.099999999999,2,133,Industrial Pumps & Fluid Systems,Low
+834,11.2,9340.8,8,86,Electric Motors & Drives,Medium
+545,6.2,3379.0,5,145,General Industrial Equipment,Low
+761,9.4,7153.400000000001,2,132,HVAC & Industrial Cooling,Low
+1417,9.4,13319.800000000001,7,214,Industrial Pumps & Fluid Systems,Medium
+1435,3.0,4305.0,12,79,Air Compressors & Pneumatics,Low
+561,17.4,9761.4,1,239,Packaging & Processing Machinery,Medium
+985,10.3,10145.5,2,489,Electric Motors & Drives,High
+181,18.4,3330.3999999999996,0,181,HVAC & Industrial Cooling,Medium
+1615,19.0,30685.0,8,30,Industrial Pumps & Fluid Systems,Medium
+1742,6.2,10800.4,8,117,Material Handling Equipment,Low
+976,15.1,14737.6,10,117,Air Compressors & Pneumatics,Medium
+637,11.4,7261.8,4,250,Air Compressors & Pneumatics,Medium
+1670,19.6,32732.000000000004,4,260,Industrial Pumps & Fluid Systems,High
+449,6.3,2828.7,2,144,Packaging & Processing Machinery,Low
+1303,15.6,20326.8,6,99,Industrial Pumps & Fluid Systems,Medium
+1170,14.2,16614.0,6,88,Electric Motors & Drives,Medium
+895,7.9,7070.5,5,186,Industrial Pumps & Fluid Systems,Low
+1565,4.7,7355.5,15,51,Air Compressors & Pneumatics,Low
+1793,15.0,26895.0,7,416,HVAC & Industrial Cooling,High
+607,16.8,10197.6,2,317,Industrial Pumps & Fluid Systems,High
+364,8.3,3021.2000000000003,0,364,Packaging & Processing Machinery,Medium
+1471,14.9,21917.9,10,111,General Industrial Equipment,Medium
+961,9.9,9513.9,5,121,HVAC & Industrial Cooling,Low
+324,16.3,5281.2,0,324,Material Handling Equipment,High
+784,6.0,4704.0,4,190,Power Generators & Alternators,Medium
+1424,19.8,28195.2,9,113,Industrial Pumps & Fluid Systems,High
+215,7.7,1655.5,2,25,Packaging & Processing Machinery,Low
+1299,9.4,12210.6,10,105,HVAC & Industrial Cooling,Low
+666,3.2,2131.2000000000003,3,302,Packaging & Processing Machinery,Medium
+1321,4.2,5548.2,4,155,Material Handling Equipment,Low
+1696,12.3,20860.800000000003,13,157,Air Compressors & Pneumatics,High
+1290,7.4,9546.0,9,55,Packaging & Processing Machinery,Low
+559,18.7,10453.3,1,11,HVAC & Industrial Cooling,Low
+1605,2.3,3691.4999999999995,7,128,Packaging & Processing Machinery,Low
+50,9.6,480.0,0,50,Packaging & Processing Machinery,Low
+940,8.7,8177.999999999999,5,103,Packaging & Processing Machinery,Medium
+1790,2.4,4296.0,10,200,Electric Motors & Drives,Medium
+896,4.5,4032.0,2,12,Electric Motors & Drives,Low
+823,10.3,8476.900000000001,4,120,Air Compressors & Pneumatics,Medium
+1573,11.9,18718.7,12,186,Industrial Pumps & Fluid Systems,High
+129,10.1,1302.8999999999999,0,129,Packaging & Processing Machinery,Low
+781,12.6,9840.6,6,10,Material Handling Equipment,Low
+507,13.9,7047.3,2,31,Industrial Pumps & Fluid Systems,Low
+1652,2.2,3634.4,5,486,Material Handling Equipment,Medium
+1351,11.3,15266.300000000001,5,407,Industrial Pumps & Fluid Systems,High
+969,21.3,20639.7,6,229,Air Compressors & Pneumatics,High
+555,12.4,6882.0,1,182,Packaging & Processing Machinery,Medium
+363,15.6,5662.8,1,233,Packaging & Processing Machinery,Medium
+31,8.2,254.2,0,31,Power Generators & Alternators,Low
+404,17.5,7070.0,3,143,Material Handling Equipment,Low
+322,17.5,5635.0,1,74,Industrial Pumps & Fluid Systems,Medium
+866,12.4,10738.4,2,269,Industrial Pumps & Fluid Systems,High
+1034,21.5,22231.0,5,140,General Industrial Equipment,Medium
+582,4.5,2619.0,3,122,General Industrial Equipment,Low
+347,2.3,798.0999999999999,2,39,Electric Motors & Drives,Low
+1555,17.4,27056.999999999996,7,296,Power Generators & Alternators,High
+410,18.1,7421.000000000001,1,220,HVAC & Industrial Cooling,Medium
+1676,4.4,7374.400000000001,15,29,General Industrial Equipment,Low
+43,7.3,313.9,0,43,HVAC & Industrial Cooling,Low
+533,2.4,1279.2,1,224,Electric Motors & Drives,Medium
+260,7.9,2054.0,1,63,Electric Motors & Drives,Low
+1137,17.5,19897.5,6,260,Electric Motors & Drives,High
+159,12.4,1971.6000000000001,0,159,Material Handling Equipment,Medium
+1796,9.0,16164.0,11,280,Material Handling Equipment,High
+867,9.4,8149.8,3,431,Air Compressors & Pneumatics,High
+1198,2.0,2396.0,6,189,Air Compressors & Pneumatics,Medium
+920,8.0,7360.0,1,203,Electric Motors & Drives,Low
+57,14.9,849.3000000000001,1,24,Power Generators & Alternators,Low
+95,21.5,2042.5,0,95,Industrial Pumps & Fluid Systems,Low
+1216,18.9,22982.399999999998,6,189,Material Handling Equipment,High
+1282,2.5,3205.0,7,172,Power Generators & Alternators,Low
+290,20.0,5800.0,1,211,Packaging & Processing Machinery,Medium
+1502,17.7,26585.399999999998,12,23,Material Handling Equipment,Medium
+1477,17.6,25995.2,11,100,Material Handling Equipment,Medium
+489,11.2,5476.799999999999,2,255,Air Compressors & Pneumatics,Medium
+1729,10.0,17290.0,8,23,Industrial Pumps & Fluid Systems,Low
+330,8.1,2673.0,2,108,Industrial Pumps & Fluid Systems,Low
+948,3.3,3128.3999999999996,8,42,General Industrial Equipment,Low
+1356,6.6,8949.6,12,189,HVAC & Industrial Cooling,Medium
+316,6.9,2180.4,3,10,HVAC & Industrial Cooling,Low
+1448,11.7,16941.6,7,43,HVAC & Industrial Cooling,Medium
+1063,16.9,17964.699999999997,8,28,HVAC & Industrial Cooling,Medium
+1760,11.5,20240.0,11,161,Packaging & Processing Machinery,High
+659,3.2,2108.8,3,269,Packaging & Processing Machinery,Medium
+299,21.2,6338.8,4,45,Material Handling Equipment,Low
+621,20.9,12978.9,3,86,Electric Motors & Drives,Medium
+1658,17.7,29346.6,6,323,Air Compressors & Pneumatics,High
+873,21.8,19031.4,7,169,Air Compressors & Pneumatics,High
+891,12.9,11493.9,6,146,HVAC & Industrial Cooling,Low
+1414,21.3,30118.2,8,217,Material Handling Equipment,High
+1310,3.5,4585.0,6,251,General Industrial Equipment,Medium
+162,9.3,1506.6000000000001,0,162,Power Generators & Alternators,Medium
+1329,6.5,8638.5,4,125,Electric Motors & Drives,Low
+1736,5.9,10242.400000000001,6,413,Material Handling Equipment,High
+1001,4.8,4804.8,10,129,Electric Motors & Drives,Low
+542,14.4,7804.8,1,259,Electric Motors & Drives,Medium
+342,17.6,6019.200000000001,1,287,Electric Motors & Drives,High
+605,13.6,8228.0,5,121,Material Handling Equipment,Medium
+915,4.9,4483.5,2,482,HVAC & Industrial Cooling,Medium
+1337,18.2,24333.399999999998,8,243,Air Compressors & Pneumatics,High
+1174,14.7,17257.8,8,185,Air Compressors & Pneumatics,High
+1160,9.8,11368.0,6,152,HVAC & Industrial Cooling,Medium
+716,15.5,11098.0,3,41,Electric Motors & Drives,Low
+1257,7.2,9050.4,11,190,Power Generators & Alternators,Medium
+194,8.9,1726.6000000000001,0,194,Industrial Pumps & Fluid Systems,Low
+334,20.3,6780.2,1,76,Material Handling Equipment,Medium
+1550,7.8,12090.0,11,13,Industrial Pumps & Fluid Systems,Low
+1685,11.4,19209.0,12,39,General Industrial Equipment,Low
+1609,19.8,31858.2,2,278,HVAC & Industrial Cooling,High
+185,16.2,2997.0,0,185,Power Generators & Alternators,Medium
+1420,3.2,4544.0,3,245,Material Handling Equipment,Medium
+1772,4.9,8682.800000000001,8,286,HVAC & Industrial Cooling,Medium
+649,2.2,1427.8000000000002,7,50,Electric Motors & Drives,Low
+1304,14.6,19038.399999999998,7,130,Air Compressors & Pneumatics,High
+986,11.0,10846.0,0,986,Industrial Pumps & Fluid Systems,High
+363,4.7,1706.1000000000001,5,119,Packaging & Processing Machinery,Low
+1695,21.2,35934.0,9,284,Packaging & Processing Machinery,High
+998,12.6,12574.8,9,57,Power Generators & Alternators,Low
+540,6.8,3672.0,3,95,Electric Motors & Drives,Low
+1346,12.0,16152.0,6,72,General Industrial Equipment,Medium
+1073,15.6,16738.8,6,201,Industrial Pumps & Fluid Systems,High
+311,3.5,1088.5,3,46,Electric Motors & Drives,Low
+826,7.5,6195.0,6,40,Industrial Pumps & Fluid Systems,Low
+1054,18.1,19077.4,5,339,Power Generators & Alternators,High
+148,11.2,1657.6,0,148,Power Generators & Alternators,Low
+1088,12.9,14035.2,4,155,General Industrial Equipment,High
+227,10.7,2428.8999999999996,0,227,Packaging & Processing Machinery,Medium
+514,2.9,1490.6,2,116,Electric Motors & Drives,Low
+1112,5.3,5893.599999999999,5,368,Material Handling Equipment,Medium
+866,10.9,9439.4,9,119,Packaging & Processing Machinery,Medium
+1214,6.2,7526.8,2,285,Electric Motors & Drives,Medium
+1038,3.0,3114.0,5,219,Packaging & Processing Machinery,Low
+720,18.9,13607.999999999998,7,148,Material Handling Equipment,Medium
+1259,21.6,27194.4,5,95,Air Compressors & Pneumatics,High
+1065,17.9,19063.5,8,53,Air Compressors & Pneumatics,Medium
+519,19.1,9912.900000000001,3,91,General Industrial Equipment,Medium
+305,6.8,2074.0,0,305,Air Compressors & Pneumatics,Medium
+722,21.2,15306.4,3,73,Air Compressors & Pneumatics,High
+271,5.9,1598.9,2,131,HVAC & Industrial Cooling,Low
+1269,21.0,26649.0,10,171,Industrial Pumps & Fluid Systems,High
+1304,21.9,28557.6,4,352,HVAC & Industrial Cooling,High
+155,16.2,2511.0,3,74,HVAC & Industrial Cooling,Low
+246,21.6,5313.6,0,246,General Industrial Equipment,High
+1359,13.4,18210.600000000002,5,64,HVAC & Industrial Cooling,Medium
+1238,7.2,8913.6,5,83,Air Compressors & Pneumatics,Medium
+1092,10.7,11684.4,7,138,Material Handling Equipment,Medium
+1276,13.9,17736.4,7,265,General Industrial Equipment,High
+1237,3.5,4329.5,9,175,General Industrial Equipment,Medium
+524,14.4,7545.6,3,240,Power Generators & Alternators,Medium
+456,21.6,9849.6,2,146,General Industrial Equipment,Medium
+1231,5.8,7139.8,6,121,Power Generators & Alternators,Low
+948,17.9,16969.199999999997,3,317,General Industrial Equipment,High
+1481,20.2,29916.2,9,155,Industrial Pumps & Fluid Systems,High
+1347,20.9,28152.3,7,42,Air Compressors & Pneumatics,Medium
+180,21.2,3816.0,2,13,General Industrial Equipment,Low
+413,12.4,5121.2,3,96,Air Compressors & Pneumatics,Low
+1691,21.5,36356.5,8,340,Air Compressors & Pneumatics,High
+337,17.1,5762.700000000001,1,274,Packaging & Processing Machinery,High
+1389,5.2,7222.8,10,73,General Industrial Equipment,Low
+775,11.5,8912.5,6,39,Electric Motors & Drives,Low
+921,16.4,15104.399999999998,5,241,Packaging & Processing Machinery,High
+404,6.9,2787.6000000000004,2,85,Electric Motors & Drives,Low
+1061,14.8,15702.800000000001,4,138,Air Compressors & Pneumatics,Medium
+1394,15.3,21328.2,8,280,Air Compressors & Pneumatics,High
+158,5.3,837.4,1,98,Packaging & Processing Machinery,Low
+1044,13.3,13885.2,6,179,Packaging & Processing Machinery,High
+698,17.4,12145.199999999999,4,137,Electric Motors & Drives,Medium
+1405,12.0,16860.0,8,183,Power Generators & Alternators,High
+1411,2.2,3104.2000000000003,8,35,Electric Motors & Drives,Low
+546,2.2,1201.2,4,70,Packaging & Processing Machinery,Low
+1548,9.1,14086.8,15,132,Material Handling Equipment,Low
+115,20.5,2357.5,0,115,Packaging & Processing Machinery,Medium
+1228,6.6,8104.799999999999,11,76,Material Handling Equipment,Low
+1246,14.7,18316.2,4,447,Industrial Pumps & Fluid Systems,High
+340,6.4,2176.0,1,35,Packaging & Processing Machinery,Low
+1172,8.4,9844.800000000001,7,92,Industrial Pumps & Fluid Systems,Low
+1271,19.0,24149.0,8,69,Power Generators & Alternators,High
+456,16.6,7569.6,3,48,Electric Motors & Drives,Low
+1467,3.9,5721.3,6,132,Material Handling Equipment,Low
+143,10.6,1515.8,1,45,Electric Motors & Drives,Low
+1198,2.6,3114.8,10,30,Industrial Pumps & Fluid Systems,Low
+1591,11.6,18455.6,11,178,Material Handling Equipment,High
+1701,15.2,25855.199999999997,14,127,Electric Motors & Drives,Medium
+332,4.4,1460.8000000000002,2,57,Packaging & Processing Machinery,Low
+773,7.8,6029.4,2,291,Air Compressors & Pneumatics,Medium
+617,10.0,6170.0,4,200,Industrial Pumps & Fluid Systems,Low
+1016,20.4,20726.399999999998,4,301,Electric Motors & Drives,High
+374,21.9,8190.599999999999,1,161,Industrial Pumps & Fluid Systems,High
+843,2.9,2444.7,3,393,HVAC & Industrial Cooling,Medium
+830,17.2,14276.0,3,242,Industrial Pumps & Fluid Systems,High
+1054,9.4,9907.6,1,483,Material Handling Equipment,High
+1200,9.8,11760.0,8,158,HVAC & Industrial Cooling,Medium
+1340,17.1,22914.000000000004,13,155,General Industrial Equipment,High
+1707,20.4,34822.799999999996,8,280,Material Handling Equipment,High
+1106,21.0,23226.0,5,344,Air Compressors & Pneumatics,High
+1357,13.5,18319.5,9,143,HVAC & Industrial Cooling,Medium
+1122,9.1,10210.199999999999,8,180,General Industrial Equipment,Medium
+390,17.8,6942.0,1,37,Packaging & Processing Machinery,Low
+1655,7.0,11585.0,9,145,Industrial Pumps & Fluid Systems,Low
+1273,13.3,16930.9,12,166,Electric Motors & Drives,High
+1039,9.2,9558.8,5,250,Power Generators & Alternators,Medium
+733,15.1,11068.3,6,97,Industrial Pumps & Fluid Systems,Medium
+604,6.8,4107.2,2,237,General Industrial Equipment,Medium
+1638,5.8,9500.4,12,40,Industrial Pumps & Fluid Systems,Low
+1214,20.4,24765.6,7,43,Air Compressors & Pneumatics,Medium
+1734,4.0,6936.0,13,11,Packaging & Processing Machinery,Low
+1142,12.1,13818.199999999999,10,115,Power Generators & Alternators,Low
+717,6.4,4588.8,11,76,HVAC & Industrial Cooling,Low
+810,2.8,2268.0,3,103,HVAC & Industrial Cooling,Low
+614,2.7,1657.8000000000002,3,144,HVAC & Industrial Cooling,Low
+618,5.5,3399.0,0,618,General Industrial Equipment,Medium
+1212,19.3,23391.600000000002,5,213,Material Handling Equipment,High
+518,7.6,3936.7999999999997,1,259,Material Handling Equipment,Medium
+1000,21.0,21000.0,7,156,Electric Motors & Drives,High
+1377,13.6,18727.2,7,263,Power Generators & Alternators,High
+1663,10.7,17794.1,10,185,HVAC & Industrial Cooling,High
+1434,13.6,19502.399999999998,7,134,Material Handling Equipment,High
+1155,12.3,14206.5,6,260,General Industrial Equipment,High
+523,17.2,8995.6,1,407,Electric Motors & Drives,High
+1697,7.6,12897.199999999999,11,140,Packaging & Processing Machinery,Medium
+1667,9.1,15169.699999999999,9,59,Electric Motors & Drives,Low
+48,19.9,955.1999999999999,1,38,Material Handling Equipment,Low
+1507,20.9,31496.3,8,319,Air Compressors & Pneumatics,High
+1535,19.9,30546.499999999996,8,229,General Industrial Equipment,High
+1647,10.4,17128.8,12,87,Air Compressors & Pneumatics,Medium
+426,17.6,7497.6,1,343,HVAC & Industrial Cooling,High
+1030,11.5,11845.0,9,29,Air Compressors & Pneumatics,Low
+1332,12.0,15984.0,3,214,HVAC & Industrial Cooling,High
+880,6.1,5368.0,4,100,HVAC & Industrial Cooling,Low
+1418,13.8,19568.4,7,182,Material Handling Equipment,High
+1384,5.7,7888.8,9,198,Air Compressors & Pneumatics,Medium
+1694,8.6,14568.4,10,11,HVAC & Industrial Cooling,Low
+1397,19.1,26682.7,7,177,Power Generators & Alternators,High
+851,6.1,5191.099999999999,7,121,Packaging & Processing Machinery,Low
+484,3.4,1645.6,4,33,Electric Motors & Drives,Low
+1654,3.4,5623.599999999999,12,166,Electric Motors & Drives,Medium
+754,20.8,15683.2,5,204,Material Handling Equipment,High
+1708,12.1,20666.8,6,374,Air Compressors & Pneumatics,High
+1118,10.2,11403.599999999999,7,77,Air Compressors & Pneumatics,Low
+1129,18.2,20547.8,7,203,HVAC & Industrial Cooling,High
+740,18.7,13838.0,3,93,General Industrial Equipment,Medium
+172,8.6,1479.2,0,172,Industrial Pumps & Fluid Systems,Low
+946,15.9,15041.4,4,216,HVAC & Industrial Cooling,High
+857,17.4,14911.8,3,58,Packaging & Processing Machinery,Low
+634,15.1,9573.4,6,41,Power Generators & Alternators,Low
+1526,5.0,7630.0,4,138,Electric Motors & Drives,Low
+1470,19.5,28665.0,8,111,HVAC & Industrial Cooling,High
+334,12.8,4275.2,1,44,Industrial Pumps & Fluid Systems,Low
+765,7.6,5814.0,7,60,Industrial Pumps & Fluid Systems,Low
+1550,10.5,16275.0,6,208,HVAC & Industrial Cooling,High
+320,2.8,896.0,0,320,Material Handling Equipment,Medium
+131,4.6,602.5999999999999,1,54,Electric Motors & Drives,Low
+1320,17.3,22836.0,6,86,Material Handling Equipment,High
+896,2.0,1792.0,4,330,Power Generators & Alternators,Medium
+997,10.3,10269.1,9,23,Industrial Pumps & Fluid Systems,Medium
+1675,12.5,20937.5,10,140,Industrial Pumps & Fluid Systems,Medium
+1003,3.1,3109.3,9,33,Packaging & Processing Machinery,Low
+871,21.5,18726.5,2,441,Power Generators & Alternators,High
+991,6.5,6441.5,11,147,Industrial Pumps & Fluid Systems,Low
+971,8.1,7865.099999999999,4,278,Power Generators & Alternators,Medium
+1056,8.1,8553.6,13,109,Electric Motors & Drives,Low
+114,6.6,752.4,2,19,Air Compressors & Pneumatics,Low
+357,2.0,714.0,3,177,Industrial Pumps & Fluid Systems,Low
+845,16.6,14027.000000000002,3,416,Packaging & Processing Machinery,High
+1503,21.3,32013.9,3,620,Electric Motors & Drives,High
+483,6.5,3139.5,6,64,HVAC & Industrial Cooling,Low
+658,15.3,10067.4,5,72,Power Generators & Alternators,Medium
+1274,16.8,21403.2,3,364,HVAC & Industrial Cooling,High
+1207,19.0,22933.0,9,75,Material Handling Equipment,Medium
+694,10.5,7287.0,3,344,Electric Motors & Drives,High
+41,8.1,332.09999999999997,0,41,HVAC & Industrial Cooling,Low
+1186,8.5,10081.0,4,338,General Industrial Equipment,High
+333,16.3,5427.900000000001,2,56,General Industrial Equipment,Low
+1346,18.3,24631.8,8,240,Industrial Pumps & Fluid Systems,High
+1004,5.6,5622.4,9,61,Power Generators & Alternators,Low
+1353,9.4,12718.2,12,155,Air Compressors & Pneumatics,Medium
+1793,20.0,35860.0,11,216,Electric Motors & Drives,High
+812,18.1,14697.2,6,155,Industrial Pumps & Fluid Systems,Medium
+72,21.7,1562.3999999999999,1,33,Packaging & Processing Machinery,Low
+973,17.1,16638.300000000003,7,32,Material Handling Equipment,Medium
+372,9.9,3682.8,1,149,Power Generators & Alternators,Low
+1379,13.8,19030.2,9,160,Electric Motors & Drives,High
+527,15.2,8010.4,3,30,General Industrial Equipment,Low
+393,3.6,1414.8,2,73,Electric Motors & Drives,Low
+920,12.9,11868.0,6,227,Air Compressors & Pneumatics,High
+456,16.2,7387.2,3,81,General Industrial Equipment,Low
+1034,5.3,5480.2,4,171,Air Compressors & Pneumatics,Medium
+50,17.6,880.0000000000001,1,11,Packaging & Processing Machinery,Low
+436,13.7,5973.2,7,78,Material Handling Equipment,Low
+648,21.0,13608.0,6,168,Packaging & Processing Machinery,High
+1044,2.8,2923.2,5,234,Industrial Pumps & Fluid Systems,Medium
+365,7.3,2664.5,1,255,Industrial Pumps & Fluid Systems,Medium
+1170,14.0,16380.0,8,77,Packaging & Processing Machinery,High
+1177,7.9,9298.300000000001,5,116,Material Handling Equipment,Low
+428,16.3,6976.400000000001,2,118,Packaging & Processing Machinery,Medium
+822,17.2,14138.4,2,112,Material Handling Equipment,Medium
+744,4.1,3050.3999999999996,4,150,Material Handling Equipment,Low
+80,12.3,984.0,0,80,HVAC & Industrial Cooling,Low
+353,12.2,4306.599999999999,3,74,General Industrial Equipment,Low
+818,9.4,7689.200000000001,6,143,Power Generators & Alternators,Low
+170,20.7,3519.0,1,121,Material Handling Equipment,Medium
+499,18.6,9281.400000000001,4,164,Air Compressors & Pneumatics,High
+816,15.9,12974.4,4,88,Material Handling Equipment,Medium
+1387,16.3,22608.100000000002,11,189,Material Handling Equipment,High
+993,11.2,11121.599999999999,6,259,Material Handling Equipment,High
+1037,20.4,21154.8,7,130,HVAC & Industrial Cooling,High
+402,15.9,6391.8,1,96,General Industrial Equipment,Low
+1617,16.6,26842.2,9,313,HVAC & Industrial Cooling,High
+523,19.2,10041.6,4,97,Industrial Pumps & Fluid Systems,Medium
+1592,7.5,11940.0,6,333,HVAC & Industrial Cooling,High
+1722,18.1,31168.2,7,181,Air Compressors & Pneumatics,High
+780,5.9,4602.0,1,26,Air Compressors & Pneumatics,Low
+1209,8.9,10760.1,4,232,HVAC & Industrial Cooling,Medium
+320,8.7,2784.0,4,47,General Industrial Equipment,Low
+1701,21.6,36741.600000000006,10,228,Packaging & Processing Machinery,High
+1197,19.1,22862.7,4,243,Power Generators & Alternators,High
+135,16.0,2160.0,2,15,General Industrial Equipment,Low
+1473,16.5,24304.5,8,257,HVAC & Industrial Cooling,High
+699,13.2,9226.8,4,61,Material Handling Equipment,Medium
+1711,20.9,35759.899999999994,6,24,Electric Motors & Drives,Medium
+31,11.9,368.90000000000003,0,31,Power Generators & Alternators,Low
+618,9.6,5932.8,7,77,Power Generators & Alternators,Low
+673,5.3,3566.9,6,121,Air Compressors & Pneumatics,Low
+119,17.7,2106.2999999999997,1,65,Power Generators & Alternators,Low
+1398,16.7,23346.6,10,113,HVAC & Industrial Cooling,High
+379,9.7,3676.2999999999997,1,16,Material Handling Equipment,Low
+1512,2.5,3780.0,7,60,Material Handling Equipment,Low
+1316,18.8,24740.8,8,250,Industrial Pumps & Fluid Systems,High
+1404,2.2,3088.8,8,254,Material Handling Equipment,Medium
+1161,16.1,18692.100000000002,7,195,General Industrial Equipment,High
+1639,21.4,35074.6,7,296,Material Handling Equipment,High
+1092,10.8,11793.6,11,101,Air Compressors & Pneumatics,Medium
+938,6.7,6284.6,7,115,Material Handling Equipment,Low
+188,16.1,3026.8,1,22,Industrial Pumps & Fluid Systems,Low
+1636,18.3,29938.800000000003,6,155,Electric Motors & Drives,High
+988,12.9,12745.2,5,128,HVAC & Industrial Cooling,Low
+341,21.3,7263.3,1,212,Air Compressors & Pneumatics,High
+1294,3.0,3882.0,5,150,General Industrial Equipment,Low
+474,12.1,5735.4,3,124,Electric Motors & Drives,Low
+327,16.4,5362.799999999999,2,161,Air Compressors & Pneumatics,Medium
+981,19.3,18933.3,6,66,Packaging & Processing Machinery,High
+65,5.6,364.0,0,65,Power Generators & Alternators,Low
+1137,18.0,20466.0,9,135,Packaging & Processing Machinery,Medium
+1505,13.1,19715.5,11,166,Material Handling Equipment,High
+1438,9.9,14236.2,8,142,Electric Motors & Drives,Low
+1225,4.6,5635.0,5,172,Material Handling Equipment,Medium
+1429,19.3,27579.7,9,192,Power Generators & Alternators,High
+1738,5.1,8863.8,15,86,Air Compressors & Pneumatics,Low
+1415,8.2,11602.999999999998,13,78,Power Generators & Alternators,Low
+588,7.8,4586.4,1,53,Industrial Pumps & Fluid Systems,Low
+920,19.4,17848.0,4,215,Power Generators & Alternators,High
+170,15.5,2635.0,0,170,Industrial Pumps & Fluid Systems,Medium
+916,17.9,16396.399999999998,7,47,Power Generators & Alternators,Medium
+1171,7.0,8197.0,6,327,HVAC & Industrial Cooling,High
+1330,14.5,19285.0,10,31,Industrial Pumps & Fluid Systems,Low
+755,13.4,10117.0,8,82,Electric Motors & Drives,Medium
+1273,18.7,23805.1,4,250,Material Handling Equipment,High
+1079,20.1,21687.9,4,163,General Industrial Equipment,High
+550,2.2,1210.0,3,246,Material Handling Equipment,Medium
+39,15.5,604.5,0,39,Packaging & Processing Machinery,Low
+1013,3.0,3039.0,2,526,Material Handling Equipment,Medium
+407,13.0,5291.0,3,63,Air Compressors & Pneumatics,Low
+1686,7.8,13150.8,15,95,HVAC & Industrial Cooling,Medium
+1690,8.1,13689.0,6,186,Power Generators & Alternators,Medium
+711,9.1,6470.099999999999,6,12,Packaging & Processing Machinery,Low
+613,14.4,8827.2,9,101,Air Compressors & Pneumatics,Medium
+181,8.7,1574.6999999999998,0,181,Air Compressors & Pneumatics,Low
+749,16.7,12508.3,3,47,Industrial Pumps & Fluid Systems,Low
+1102,10.1,11130.199999999999,5,151,Material Handling Equipment,Medium
+1207,3.4,4103.8,5,244,Electric Motors & Drives,Medium
+888,17.7,15717.599999999999,7,212,General Industrial Equipment,High
+1346,7.7,10364.2,7,303,Electric Motors & Drives,High
+1633,10.7,17473.1,11,181,Packaging & Processing Machinery,High
+79,15.7,1240.3,0,79,HVAC & Industrial Cooling,Low
+693,8.6,5959.8,2,134,Electric Motors & Drives,Low
+560,3.1,1736.0,1,74,Power Generators & Alternators,Low
+1665,9.5,15817.5,9,290,Electric Motors & Drives,High
+1113,20.9,23261.699999999997,8,25,Packaging & Processing Machinery,Medium
+1220,14.8,18056.0,6,253,General Industrial Equipment,High
+1255,15.4,19327.0,3,536,Electric Motors & Drives,High
+886,14.6,12935.6,9,140,Power Generators & Alternators,Medium
+175,6.0,1050.0,0,175,Industrial Pumps & Fluid Systems,Medium
+944,10.4,9817.6,5,204,HVAC & Industrial Cooling,Medium
+1729,17.0,29393.0,2,302,Packaging & Processing Machinery,High
+1022,4.0,4088.0,4,218,Industrial Pumps & Fluid Systems,Medium
+1492,7.6,11339.199999999999,14,192,Industrial Pumps & Fluid Systems,Medium
+271,7.5,2032.5,0,271,Industrial Pumps & Fluid Systems,Medium
+610,10.6,6466.0,4,134,Air Compressors & Pneumatics,Low
+716,21.6,15465.6,3,122,HVAC & Industrial Cooling,Medium
+1614,3.4,5487.599999999999,7,253,General Industrial Equipment,Medium
+512,12.4,6348.8,3,175,Material Handling Equipment,Medium
+1161,5.6,6501.599999999999,6,200,HVAC & Industrial Cooling,Medium
+1279,21.4,27370.6,9,10,Air Compressors & Pneumatics,Medium
+702,4.3,3018.6,5,80,Material Handling Equipment,Low
+660,10.1,6666.0,3,227,HVAC & Industrial Cooling,Medium
+690,16.8,11592.0,0,690,Industrial Pumps & Fluid Systems,High
+691,16.1,11125.1,5,112,Packaging & Processing Machinery,High
+1485,10.5,15592.5,14,28,Material Handling Equipment,Medium
+834,8.9,7422.6,4,61,Power Generators & Alternators,Low
+1708,10.0,17080.0,13,127,Power Generators & Alternators,Medium
+448,7.3,3270.4,1,167,Electric Motors & Drives,Low
+1017,6.1,6203.7,0,1017,Material Handling Equipment,High
+1508,11.7,17643.6,7,372,Packaging & Processing Machinery,High
+1213,7.4,8976.2,4,64,General Industrial Equipment,Low
+1576,7.7,12135.2,11,23,Air Compressors & Pneumatics,Low
+679,15.1,10252.9,0,679,Industrial Pumps & Fluid Systems,High
+998,21.4,21357.199999999997,11,22,Electric Motors & Drives,High
+619,14.1,8727.9,2,349,Power Generators & Alternators,High
+1130,3.5,3955.0,2,611,Air Compressors & Pneumatics,Medium
+538,3.5,1883.0,3,36,Air Compressors & Pneumatics,Low
+470,21.0,9870.0,1,98,Industrial Pumps & Fluid Systems,Medium
+1307,7.9,10325.300000000001,6,50,General Industrial Equipment,Low
+950,3.8,3610.0,6,147,General Industrial Equipment,Low
+799,14.0,11186.0,4,15,Material Handling Equipment,Low
+1373,14.5,19908.5,14,171,Power Generators & Alternators,High
+292,15.0,4380.0,1,189,General Industrial Equipment,Medium
+1650,7.3,12045.0,9,306,Packaging & Processing Machinery,High
+1711,2.3,3935.2999999999997,3,527,General Industrial Equipment,Medium
+1607,21.3,34229.1,7,395,Air Compressors & Pneumatics,High
+1427,7.0,9989.0,3,410,Industrial Pumps & Fluid Systems,High
+666,15.5,10323.0,5,25,Packaging & Processing Machinery,Low
+1220,16.1,19642.0,12,165,Material Handling Equipment,High
+488,14.2,6929.599999999999,1,94,Power Generators & Alternators,Low
+1028,8.3,8532.400000000001,4,209,Material Handling Equipment,High
+1333,7.4,9864.2,9,19,Air Compressors & Pneumatics,Low
+729,14.0,10206.0,7,147,Packaging & Processing Machinery,Medium
+331,19.3,6388.3,3,147,Packaging & Processing Machinery,Low
+1584,20.9,33105.6,10,210,Packaging & Processing Machinery,High
+1633,4.1,6695.299999999999,15,165,Air Compressors & Pneumatics,Medium
+1271,5.1,6482.099999999999,7,284,Air Compressors & Pneumatics,Medium
+1155,20.9,24139.5,5,234,Material Handling Equipment,High
+583,16.7,9736.1,4,77,Electric Motors & Drives,Medium
+317,19.7,6244.9,1,193,Material Handling Equipment,Medium
+1220,6.1,7442.0,7,204,Power Generators & Alternators,Low
+650,13.8,8970.0,4,51,Industrial Pumps & Fluid Systems,Low
+1035,16.0,16560.0,5,160,Packaging & Processing Machinery,Medium
+65,15.6,1014.0,1,29,Electric Motors & Drives,Low
+773,10.2,7884.599999999999,7,143,Industrial Pumps & Fluid Systems,Low
+1794,2.3,4126.2,12,39,Electric Motors & Drives,Low
+382,13.7,5233.4,0,382,General Industrial Equipment,High
+1729,7.1,12275.9,11,18,General Industrial Equipment,Low
+102,11.0,1122.0,0,102,HVAC & Industrial Cooling,Low
+677,21.2,14352.4,2,179,General Industrial Equipment,High
+1406,10.0,14060.0,5,299,Material Handling Equipment,Medium
+1123,18.8,21112.4,3,177,General Industrial Equipment,High
+454,5.8,2633.2,2,154,Air Compressors & Pneumatics,Low
+1028,15.4,15831.2,8,166,Packaging & Processing Machinery,High
+737,21.5,15845.5,4,237,Material Handling Equipment,High
+590,4.0,2360.0,2,315,Industrial Pumps & Fluid Systems,Medium
+857,2.2,1885.4,5,85,HVAC & Industrial Cooling,Low
+1695,10.7,18136.5,11,232,HVAC & Industrial Cooling,High
+985,3.9,3841.5,5,186,HVAC & Industrial Cooling,Medium
+546,17.0,9282.0,0,546,Industrial Pumps & Fluid Systems,High
+457,20.3,9277.1,3,210,Industrial Pumps & Fluid Systems,High
+1592,10.7,17034.399999999998,10,198,Industrial Pumps & Fluid Systems,High
+189,7.2,1360.8,0,189,Industrial Pumps & Fluid Systems,Low
+178,10.7,1904.6,0,178,HVAC & Industrial Cooling,Medium
+805,16.5,13282.5,4,311,HVAC & Industrial Cooling,High
+1283,2.2,2822.6000000000004,8,55,Electric Motors & Drives,Low
+1765,13.8,24357.0,8,391,Material Handling Equipment,High
+1615,14.3,23094.5,8,26,Packaging & Processing Machinery,Low
+96,14.8,1420.8000000000002,1,75,General Industrial Equipment,Low
+1043,6.8,7092.4,8,113,General Industrial Equipment,Low
+410,16.3,6683.0,0,410,Air Compressors & Pneumatics,High
+87,3.8,330.59999999999997,0,87,HVAC & Industrial Cooling,Low

@@ -1,0 +1,50 @@
+# Python Bytecode and Cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual Environments
+venv/
+.venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# Testing and Coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+nosetests.xml
+coverage.xml
+
+# Local Databases and Storage (Preventing leak of local/production data)
+*.db
+*.sqlite
+*.sqlite3
+database/*.db
+
+# Secrets, Credentials, and Environment Configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.cert
+
+# Operating System Files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# User Uploaded Artifacts (Preserve folder structure via .gitkeep)
+assets/product_images/*
+!assets/product_images/.gitkeep
+
+# Logs and Temporary Files
+*.log
+temp/
+tmp/
